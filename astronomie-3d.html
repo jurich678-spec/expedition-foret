@@ -7,7 +7,7 @@
 <!--
   Modèle 3D d'astronomie pour le cours de science de secondaire 2, écrit le 2026-11-26 par Claude.
   CE FICHIER EST FABRIQUÉ, ne pas le modifier à la main : il est produit par construire.mjs à partir de modele-3d.html.
-  Fabriqué le 2026-11-28 06:28 UTC. Tout est dedans : il marche sans Internet, seul dans une page ou dans un cadre (iframe).
+  Fabriqué le 2026-11-28 07:32 UTC. Tout est dedans : il marche sans Internet, seul dans une page ou dans un cadre (iframe).
   Contient three.js 0.170.0 (© 2010-2024 three.js authors, licence MIT) et la police Nunito (licence SIL Open Font 1.1).
   Ne jamais écrire ici le nom d'une élève, d'un enseignant ou d'une école : le fichier fabriqué est publié.
   Faits : fiche-notes-astronomie.md, à côté (transcription mot pour mot des 2 pages de notes de l'enseignant).
@@ -37,7 +37,7 @@
   le but et « Commencer » passent avant la liste des mots, avec un mode d'emploi en trois lignes tant qu'aucune étoile
   n'est gagnée. Quand un mot est choisi, les scènes et la liste des mots se rangent : il reste « Les mots » et
   « Suivant ». Le mot et la case « À toi » (avec « étape 2 sur 6 ») sont en tête, hors de la fiche qui défile, donc
-  toujours visibles. La commande dont l'étape a besoin brille, les autres pâlissent (le « o » de chaque étape du tableau
+  toujours visibles. La commande dont l'étape a besoin est en vert plein, les autres pâlissent (le « o » de chaque étape du tableau
   PH). Une définition allumée propose le mot suivant. « Aide » (en haut à gauche) explique les gestes, les boutons du
   haut et les mots de la fiche ; « Noms » y est rangé. La ligne des gestes suit ce qu'on utilise, souris ou doigts, et
   trois consignes ont une version « souris ».
@@ -128,7 +128,10 @@ button:focus-visible { outline: 3px solid var(--or); outline-offset: 2px; }
 #tete .bravo { margin: 0; padding: 8px 12px 10px; border-radius: 12px; background: rgba(242, 195, 53, 0.16); border: 2px solid var(--or); font-weight: 900; color: #ffe9a6; }
 #tete .bravo button { display: block; margin-top: 8px; }
 /* la commande dont l'étape a besoin brille ; les autres pâlissent, sans disparaître : on peut toujours essayer */
-#outils button.ici { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(79, 214, 168, 0.45); animation: ici 1.3s ease-in-out infinite; }
+/* remplie en vert, comme « Commencer » et « Mot suivant » : sur tout l'écran, le vert plein veut dire « c'est ça qu'on
+   fait maintenant ». Le vert passe devant le doré d'une commande déjà enfoncée (« Rallume sa lumière ») : un simple
+   anneau vert ne tenait pas devant les commandes dorées d'à côté, même pâlies (vu sur « Galaxie », étapes 4 à 6). */
+#outils button.ici { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); box-shadow: 0 0 0 3px rgba(79, 214, 168, 0.45); animation: ici 1.3s ease-in-out infinite; }
 @keyframes ici { 50% { box-shadow: 0 0 0 7px rgba(79, 214, 168, 0.1); } }
 #outils label.ici { color: var(--ink); background: rgba(79, 214, 168, 0.14); box-shadow: 0 0 0 2px var(--accent); }
 #outils label.ici input[type="range"] { accent-color: var(--accent); }
