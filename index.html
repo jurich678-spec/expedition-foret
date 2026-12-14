@@ -580,6 +580,65 @@ body.has3d .ascard .a3{display:inline-flex;align-items:center}
 .o3dt{font-weight:800;font-size:15px}
 .o3d iframe{flex:1;min-height:0;width:100%;border:0;background:#081430}
 
+/* ---------- géographie : territoire énergétique ---------- */
+.banner.bb-energie{background:linear-gradient(135deg,#0f2d4a,#1d5f8f 62%,#8a3d14);color:#eef7ff}
+.banner.bb-energie .lvl{background:rgba(255,255,255,.14);color:#eef7ff;border-color:rgba(255,255,255,.35)}
+.banner.bb-energie .lvl.on{background:#fffaf0;color:#1d2330;border-color:#f2b705;box-shadow:0 4px 0 rgba(0,0,0,.45)}
+body.chb-energie .subj{background:#14507d}
+.ngpin path{stroke:#1d2330;stroke-width:1.6;fill:none}
+.ngpin .d{fill:#1d2330}
+.ngpin .r{fill:#fff;stroke:#1d2330;stroke-width:2.4}
+.ngpin text{font-family:var(--body);font-weight:900;font-size:20px;text-anchor:middle;fill:#1d2330}
+.ngpin.ok .r{fill:#2fa84f}.ngpin.ko .r{fill:#e8762b}.ngpin.bad .r{fill:#d8432f}.ngpin.ok text,.ngpin.ko text{fill:#fff}
+.ngpin.ask .r{fill:#f2c335;stroke-width:4;animation:ngask 1s ease-in-out infinite alternate}
+.ngpin.ask text{fill:#1d2330}
+@keyframes ngask{to{fill:#ffe99a;stroke-width:7}}
+body.lite .ngpin.ask .r{animation:none;stroke-width:6}
+.nglet{display:inline-grid;place-items:center;min-width:1.5em;height:1.5em;border-radius:50%;background:#1d2330;color:#fff;font-weight:900}
+.nglist{display:grid;gap:5px;grid-template-columns:repeat(auto-fill,minmax(138px,1fr))}
+.nglist>*{display:flex;align-items:center;gap:8px;font:800 15px var(--body);text-align:left;color:var(--ink);background:var(--panel2);border:2px solid var(--line);border-radius:10px;padding:4px 8px}
+.nglist.big{grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:8px}
+.nglist.big>*{min-height:48px;font-size:17px;cursor:pointer}
+.nglist:not(.big)>*{font-size:14px;padding:2px 8px}.nglist:not(.big) b{width:21px;height:21px;font-size:12px}
+.nglist b{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#1d2330;color:#fff;font-size:14px}
+.nglist .now{background:var(--gold);color:#1d2330}
+.nglist .ok{opacity:.6}.nglist .ok b{background:#2fa84f}.nglist .ko b{background:#e8762b}
+.ngtip{line-height:1.35}.ngnext{margin-top:8px}
+body.mapfull #stage .ngtip{position:fixed;left:10px;right:10px;bottom:10px;z-index:36;margin:0}
+.ngcoche{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.ngcoche.small{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.ngcoche.small .opt{padding:11px 12px}
+.ngcoche .opt.sel{background:var(--panel2)}
+.nggrille,.ngtablo{display:grid;gap:10px}
+.ngrow{padding:8px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.nglab{flex:1 1 150px;display:flex;align-items:center;gap:10px;font-size:clamp(17px,2.8vw,21px);line-height:1.25}
+.nglab .pix{flex:none}
+.nggrp{display:flex;flex-wrap:wrap;gap:8px}
+.ngck{display:inline-flex;align-items:center;gap:8px;min-height:48px;font:800 clamp(15px,2.2vw,17px) var(--body);padding:6px 9px;color:var(--ink);background:var(--panel2);border:3px solid var(--line);border-radius:12px;cursor:pointer}
+.ngck .box{flex:none;width:22px;height:22px;border:3px solid var(--line);border-radius:6px;background:#fff}
+.ngck.sel{background:var(--gold);color:#1d2330}.ngck.sel .box{background:#1d2330}
+.ngck.good{background:var(--good);color:#fff}.ngck.bad{background:var(--bad);color:#fff;text-decoration:line-through}
+.ngrow.ok,.ngtrow.ok{border-color:var(--good)}.ngrow.ko{border-color:var(--warn)}
+.ngwhy{flex-basis:100%;font-size:16px;font-weight:700}.ngwhy:empty{display:none}
+.ngtrow{padding:12px 14px;display:grid;gap:10px}
+.ngtrow .nglab{flex:none}
+.ngcells{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));align-items:start}
+.ngcell{display:grid;gap:6px}
+.ngcell>span{font-weight:800;font-size:16px}
+.ngcell>span b{font-weight:900}
+.ngcell input.txt{font-size:clamp(17px,2.7vw,20px);padding:10px 12px}
+.ngcell input.ok{border-color:var(--good);background:#d9f5df;opacity:1}
+.ngcell input.ko{border-color:var(--warn);background:#ffe6d6;opacity:1}
+.ngscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.ngtab{width:100%;border-collapse:collapse;font-size:clamp(15px,2.4vw,18px)}
+.ngtab th,.ngtab td{border:2px solid var(--line);padding:8px 10px;text-align:center;vertical-align:middle;line-height:1.3}
+.ngtab thead th{background:var(--panel2);font-weight:900;font-size:.9em}
+.ngtab tbody th{text-align:left;font-weight:900}
+.ngx{color:var(--good);font-size:1.3em;font-weight:900}
+.ngti{display:inline-flex;align-items:center;gap:8px}.ngti .pix{flex:none}
+.ngvf b.pos{color:var(--good)}.ngvf b.neg{color:var(--warn)}
+@media (min-width:700px){.ngtrow:has(>.nglab){grid-template-columns:minmax(150px,190px) minmax(0,1fr);align-items:center}}
+@media (max-width:560px){.ngtab{font-size:14px}.ngtab .ngti .pix{display:none}.ngtab thead th{font-size:12px;padding:5px 3px}.ngtab tbody th{font-size:13px}.ngmap .zoombar{flex-direction:row;top:auto;bottom:5px;right:5px;gap:5px}.ngmap .zb{width:36px;height:32px;border-radius:9px;font-size:20px;padding:0}.ngtab th,.ngtab td{padding:6px 5px}.nglist{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body class="t-briques">
@@ -2120,7 +2179,7 @@ GAMES.recall = (stage, s, api) => {
   const add = () => {
     const v = inp.value.trim(); if (!v || done) return; inp.value = ''; inp.focus();
     const n = stripArt(norm(v));
-    const hit = LIST.find(a => a.syn.some(x => { const y = stripArt(norm(x)); return y === n || (y.length >= 5 && lev(y, n) <= (y.length >= 8 ? 2 : 1)); }));
+    const hit = LIST.find(a => a.syn.some(x => { const y = stripArt(norm(x)); return y === n || (!a.strict && y.length >= 5 && lev(y, n) <= (y.length >= 8 ? 2 : 1)); }));
     if (hit) { if (got.has(hit.name)) { list.appendChild(el(`<span class="pop">${esc(hit.name)} (déjà là)</span>`)); return; } got.add(hit.name); const c = el(`<span class="got pop">${esc(hit.name)}</span>`); list.appendChild(c); burstAt(c, 14); tone(700, 0, .08, S.theme === 'blocs' ? 'square' : 'triangle', .07); }
     else if (EXTRA.some(x => norm(x) === n || lev(norm(x), n) <= 1)) { list.appendChild(el(`<span class="pop ${C.countExtra ? 'got' : ''}">${esc(v)} · ${esc(C.extraMsg)}</span>`)); if (C.countExtra) gotExtra.add(n); }
     else { list.appendChild(el(`<span class="pop">${esc(v)} · ?</span>`)); sfx('bad'); }
@@ -3935,6 +3994,575 @@ FICHES['as-recul'] = { html: () => asSec('À savoir : les définitions de tes no
   + fTrick('Une <b>galaxie</b>, c’est un assemblage d’<b>étoiles</b>. L’<b>Univers</b>, c’est <b>tout</b> ce qui existe.') };
 
 /* =========================================================
+   CHAPITRE : LE TERRITOIRE ÉNERGÉTIQUE (géographie)
+   Source unique : le corrigé du document d'étude « Énergétique » (questions 1 à 13).
+   Tout ce qui vient du corrigé est marqué « Corrigé ». Le reste (« Dans d'autres mots »,
+   « Truc de l'appli ») est une explication de l'appli, jamais présentée comme le corrigé.
+   Préfixes : ng- (niveau 1), n2- (niveau 2), n3- (niveau 3).
+   ========================================================= */
+COUNTRY_FR['352'] = 'l’Islande'; COUNTRY_FR['634'] = 'le Qatar'; COUNTRY_FR['784'] = 'les Émirats arabes unis'; COUNTRY_FR['512'] = 'Oman'; COUNTRY_FR['887'] = 'le Yémen';
+COUNTRY_FR['414'] = 'le Koweït'; COUNTRY_FR['400'] = 'la Jordanie'; COUNTRY_FR['760'] = 'la Syrie';
+
+// l : lettre du document d'étude ; id : pays sur la carte ; p : point sur le pays ; r : centre du rond
+const NG_PAYS = [
+  { k: 'sa', l: 'A', id: '682', name: 'Arabie saoudite', art: 'l’Arabie saoudite', syn: ['Arabie saoudite', 'Arabie'], p: [618, 210], r: [662, 247], ou: 'au Moyen-Orient : la grande presqu’île au sud de l’Irak' },
+  { k: 'au', l: 'B', id: '036', name: 'Australie', art: 'l’Australie', syn: ['Australie'], p: [861, 366], r: [861, 366], ou: 'en Océanie, dans l’hémisphère Sud' },
+  { k: 'br', l: 'C', id: '076', name: 'Brésil', art: 'le Brésil', syn: ['Brésil'], p: [355, 318], r: [355, 318], ou: 'le plus grand pays d’Amérique du Sud' },
+  { k: 'ca', l: 'D', id: '124', name: 'Canada', art: 'le Canada', syn: ['Canada'], p: [222, 101], r: [222, 101], ou: 'tout en haut de l’Amérique du Nord' },
+  { k: 'cn', l: 'E', id: '156', name: 'Chine', art: 'la Chine', syn: ['Chine'], p: [775, 168], r: [775, 168], ou: 'en Asie, au sud de la Russie' },
+  { k: 'us', l: 'F', id: '840', name: 'États-Unis', art: 'les États-Unis', syn: ['États-Unis', 'États-Unis d’Amérique', 'USA', 'É.-U.'], p: [226, 150], r: [226, 150], ou: 'en Amérique du Nord, juste sous le Canada' },
+  { k: 'iq', l: 'G', id: '368', name: 'Irak', art: 'l’Irak', syn: ['Irak', 'Iraq'], strict: true, p: [615, 178], r: [584, 144], ou: 'au Moyen-Orient, à l’ouest (à gauche) de l’Iran' },
+  { k: 'ir', l: 'H', id: '364', name: 'Iran', art: 'l’Iran', syn: ['Iran'], strict: true, p: [646, 178], r: [648, 139], ou: 'au Moyen-Orient, à l’est (à droite) de l’Irak' },
+  { k: 'is', l: 'I', id: '352', name: 'Islande', art: 'l’Islande', syn: ['Islande', 'Iceland'], strict: true, p: [459, 81], r: [424, 112], ou: 'l’île entre le Groenland et l’Europe, dans l’Atlantique Nord' },
+  { k: 'ni', l: 'J', id: '566', name: 'Nigeria', art: 'le Nigeria', syn: ['Nigeria'], p: [521, 255], r: [484, 292], ou: 'en Afrique, dans le creux du golfe de Guinée' },
+  { k: 'no', l: 'K', id: '578', name: 'Norvège', art: 'la Norvège', syn: ['Norvège'], p: [524, 84], r: [488, 52], ou: 'en Europe du Nord, sur la côte de l’Atlantique' },
+  { k: 'qa', l: 'L', id: '634', name: 'Qatar', art: 'le Qatar', syn: ['Qatar', 'Quatar', 'Katar'], p: [638, 205], r: [696, 196], ou: 'un tout petit pays collé sur l’est de l’Arabie saoudite' },
+  { k: 'ru', l: 'M', id: '643', name: 'Russie', art: 'la Russie', syn: ['Russie'], p: [740, 82], r: [740, 82], ou: 'l’immense pays tout en haut de l’Asie et de l’Europe' },
+  { k: 've', l: 'N', id: '862', name: 'Venezuela', art: 'le Venezuela', syn: ['Venezuela'], p: [317, 262], r: [284, 224], ou: 'tout en haut de l’Amérique du Sud, au nord du Brésil' }
+];
+const NG_REG = [['ca', 'us', 've', 'br', 'is'], ['no', 'ru', 'cn', 'au', 'ni'], ['sa', 'iq', 'ir', 'qa']]; // des groupes de pays : on apprend la carte par morceaux
+const ngP = k => NG_PAYS.find(p => p.k === k);
+const NG_TOP = ['sa', 'ca', 'is', 'no', 'qa'];
+
+// Le corrigé du document d'étude
+const NGC = {
+  situe: 'Les territoires énergétiques de l’Alberta, de la Côte-Nord et de la Jamésie se situent en <b>Amérique du Nord</b>, au <b>Canada</b>.',
+  srcAb: 'Alberta : <b>énergie fossile</b>.',
+  srcQc: 'Jamésie et Côte-Nord : <b>énergie hydraulique</b>.',
+  resAb: '<b>Sables bitumineux (pétrole)</b> OU <b>matière organique emmagasinée dans la croûte terrestre</b>.',
+  resQc: 'L’<b>eau</b>.',
+  hydro3: '<b>Pétrole</b>, <b>gaz naturel</b>, <b>charbon</b>.',
+  riv: 'Le Québec possède beaucoup de rivières à fort débit.',
+  rel: 'Le relief du Bouclier canadien est accidenté et son sol est imperméable.',
+  cli: 'Le climat permet de recevoir des précipitations toute l’année.',
+  hq: '<b>Hydro-Québec</b>.', gouv: 'Elle appartient au <b>gouvernement du Québec</b>.',
+  vfa: 'L’Alberta est plutôt en situation d’autonomie énergétique.',
+  vfb: 'L’électricité produite au Québec est suffisante pour combler les besoins de tous les Québécois.',
+  vfc: 'L’électricité au Québec est majoritairement produite par la force hydraulique.',
+  vfd: 'L’Alberta produit aussi de l’énergie à partir d’éoliennes et de barrages hydroélectriques.',
+  reseau: 'Parce que les centres de production d’hydroélectricité sont situés très loin de la majorité des consommateurs.',
+  ges: 'Production de gaz à effet de serre (GES)', res: 'Épuisement des réserves', acc: 'Risques élevés d’accidents',
+  reduire: 'Réduire la consommation d’énergie (ex. : véhicules hybrides ou électriques, transport en commun, appareils et bâtiments moins énergivores).',
+  remplacer: 'Remplacer les hydrocarbures par de l’énergie renouvelable.',
+  bio: 'Les céréales utilisées pour produire les biocarburants ne servent pas à l’alimentation humaine, alors qu’une partie de la population mondiale ne mange pas à sa faim.'
+};
+const ngNote = t => `<span class="tn">Corrigé</span> ${t}`;
+const ngX = (t, mots) => ngNote(t) + (mots ? `<br><span class="dm">Dans d’autres mots :</span> ${mots}` : '');
+
+// Question 5 : R renouvelable, N non renouvelable ; C carburant, E électricité
+const NG_SRC = [
+  { k: 'petrole', name: 'Pétrole', art: 'Le pétrole', t: 'N', u: 'CE', icon: 'baril' },
+  { k: 'hydraulique', name: 'Hydraulique', art: 'L’énergie hydraulique', t: 'R', u: 'E', icon: 'barrage' },
+  { k: 'solaire', name: 'Solaire', art: 'L’énergie solaire', t: 'R', u: 'E', icon: 'soleil' },
+  { k: 'charbon', name: 'Charbon', art: 'Le charbon', t: 'N', u: 'E', icon: 'charbon' },
+  { k: 'gaz', name: 'Gaz naturel', art: 'Le gaz naturel', t: 'N', u: 'CE', icon: 'flamme' },
+  { k: 'biomasse', name: 'Biomasse', art: 'La biomasse', t: 'R', u: 'CE', icon: 'leaf' }
+];
+const ngType = s => s.t === 'R' ? 'renouvelable' : 'non renouvelable';
+const ngUse = s => s.u === 'CE' ? 'carburant et électricité' : 'électricité';
+const ngRow = s => `${s.name} : <b>${ngType(s)}</b>, ${ngUse(s)}.`;
+const ngCombo = s => `${s.t === 'R' ? 'Renouvelable' : 'Non renouvelable'} ; ${ngUse(s)}`;
+const NG_COMBOS = ['Renouvelable ; électricité', 'Renouvelable ; carburant et électricité', 'Non renouvelable ; électricité', 'Non renouvelable ; carburant et électricité'];
+
+// Question 6 : infrastructures par étape
+const NG_INFRA = {
+  'ab-ext': { terr: 'Pétrole en Alberta', etape: 'Extraction', icon: 'puits', list: [['Chevalet de pompage', ['chevalet de pompage', 'chevalet', 'chevalets de pompage']], ['Puits', ['puits', 'puits de pétrole', 'puit']], ['Bassin de décantation', ['bassin de décantation', 'bassins de décantation', 'bassin']]] },
+  'ab-tra': { terr: 'Pétrole en Alberta', etape: 'Transformation', icon: 'usine', list: [['Raffinerie', ['raffinerie', 'raffineries', 'raffinerie de pétrole']]] },
+  'ab-dis': { terr: 'Pétrole en Alberta', etape: 'Distribution', icon: 'boat', list: [['Oléoduc', ['oléoduc', 'oléoducs', 'pipeline']], ['Chemin de fer', ['chemin de fer', 'chemins de fer', 'train', 'voie ferrée']]] },
+  'qc-ext': { terr: 'Hydroélectricité au Québec', etape: 'Production', icon: 'barrage', list: [['Barrage hydroélectrique', ['barrage hydroélectrique', 'barrage', 'barrages hydroélectriques', 'barrages']]] },
+  'qc-tra': { terr: 'Hydroélectricité au Québec', etape: 'Transformation', icon: 'usine', list: [['Centrale hydroélectrique', ['centrale hydroélectrique', 'centrale', 'centrales hydroélectriques', 'centrales']]] },
+  'qc-dis': { terr: 'Hydroélectricité au Québec', etape: 'Distribution', icon: 'pylone', list: [['Ligne à haute tension', ['ligne à haute tension', 'lignes à haute tension', 'ligne haute tension', 'haute tension']], ['Transformateur', ['transformateur', 'transformateurs']], ['Pylônes et fils', ['pylônes et fils', 'pylônes', 'pylône', 'fils et pylônes', 'pylône et fils', 'fils']]] }
+};
+const ngOu = k => NG_INFRA[k].list.map(x => x[0]).join(' OU ');
+const ngInfraLine = k => `${NG_INFRA[k].terr}, ${NG_INFRA[k].etape.toLowerCase()} : <b>${ngOu(k)}</b>.`;
+
+// Question 11 : S sables bitumineux, H hydroélectricité
+const NG_CONS = [
+  { k: 'inond', name: 'Inondation de vastes territoires', w: 'H', syn: ['inondation de vastes territoires', 'inondation', 'inondations', 'inondation de territoires', 'inonder de vastes territoires'], why: 'Pour créer un réservoir derrière un barrage, on inonde un grand territoire.' },
+  { k: 'ges', name: 'Émission de gaz à effet de serre', w: 'SH', syn: ['émission de gaz à effet de serre', 'gaz à effet de serre', 'GES', 'émission de GES', 'émissions de gaz à effet de serre'], why: 'Les deux en émettent : extraire et transformer le pétrole demande beaucoup d’énergie, et les plantes noyées dans un réservoir dégagent des gaz en pourrissant.' },
+  { k: 'eau', name: 'Contamination de l’eau', w: 'S', syn: ['contamination de l’eau', 'eau contaminée', 'contamination', 'pollution de l’eau', 'contamination des eaux'], why: 'L’eau qui a servi à séparer le pétrole du sable est sale : elle finit dans des bassins de décantation.' },
+  { k: 'defor', name: 'Déforestation importante', w: 'S', syn: ['déforestation importante', 'déforestation', 'déboisement', 'coupe de la forêt'], why: 'Le sable est sous la forêt : on enlève les arbres et le sol pour creuser.' },
+  { k: 'milieux', name: 'Détérioration des milieux naturels', w: 'SH', syn: ['détérioration des milieux naturels', 'détérioration des milieux', 'milieux naturels', 'détérioration de la nature', 'détérioration du milieu naturel'], why: 'Dans les deux cas, on transforme le territoire des plantes et des animaux.' }
+];
+const ngWho = c => c.w === 'SH' ? 'les deux' : c.w === 'S' ? 'sables bitumineux' : 'hydroélectricité';
+const ngConsLine = c => `${c.name} : <b>${c.w === 'SH' ? 'les sables bitumineux et l’hydroélectricité' : c.w === 'S' ? 'les sables bitumineux seulement' : 'l’hydroélectricité seulement'}</b>.`;
+
+// Question 12 : énoncés du document (f : faux), énoncé corrigé
+const NG_VF = [
+  { k: 'vfa', l: 'a', ok: false, t: 'L’Alberta se trouve en situation de dépendance énergétique.', c: NGC.vfa, mots: 'L’Alberta produit assez d’énergie pour ses besoins : elle ne dépend pas des autres. C’est ça, l’autonomie.' },
+  { k: 'vfb', l: 'b', ok: true, t: 'L’électricité produite au Québec est suffisante pour combler les besoins de tous les Québécois.', c: NGC.vfb, n: 'L’électricité produite au Québec n’est pas suffisante pour combler les besoins de tous les Québécois.', mots: 'Le Québec produit assez d’électricité pour tout son monde.' },
+  { k: 'vfc', l: 'c', ok: false, t: 'La majorité de la production d’électricité au Québec provient de l’énergie éolienne et solaire.', c: NGC.vfc, mots: 'Au Québec, c’est surtout la force de l’eau des barrages. Le vent et le soleil en font une petite partie.' },
+  { k: 'vfd', l: 'd', ok: false, t: 'L’énergie produite en Alberta ne provient que de l’exploitation d’hydrocarbures.', c: NGC.vfd, mots: 'Le piège, c’est « ne… que » : l’Alberta a surtout du pétrole, mais elle a aussi des éoliennes et des barrages.' }
+];
+
+/* ---------- Icônes ---------- */
+Object.assign(ICONS, {
+  goutte: ['...A...', '...A...', '..AAA..', '.AWAAA.', '.AWAAA.', '.AAAAA.', '..AAA..'],
+  eclair: ['....YY.', '...YY..', '..YY...', '.YYYYY.', '...YY..', '..YY...', '.YY....'],
+  baril: ['.KKKKK.', '.RRWRR.', '.KKKKK.', '.RRWRR.', '.RRWRR.', '.KKKKK.', '.RRWRR.'],
+  barrage: ['......W', 'AASS..W', 'AASSS..', 'AASSSS.', 'AASSSSS', 'AAAAAAA', 'AAAAAAA'],
+  charbon: ['.......', '..QQ...', '.QKKQ..', '.KKKKQ.', 'QKKQKKQ', 'KKKKKKK', 'KQKKKQK'],
+  flamme: ['...A...', '..AA...', '..AAA..', '.AAIAA.', '.AIIAA.', '.AIIIA.', '..AIA..'],
+  puits: ['K......', 'KKKKKK.', 'K..Q.KK', 'K..Q..K', 'K.Q.Q.K', '.Q...Q.', 'BBBBBBB'],
+  usine: ['.Q..Q..', '..Q..Q.', '..S..S.', '..S..S.', 'SSSSSSS', 'SYSYSYS', 'SSSSSSS'],
+  pylone: ['...S...', 'SSSSSSS', 'Y..S..Y', '.SSSSS.', '..S.S..', '..SSS..', '.S...S.'],
+  ampoule: ['..YYY..', '.YWYYY.', '.YWYYY.', '.YYYYY.', '..YYY..', '..SSS..', '...S...']
+});
+
+/* ---------- Quêtes et éléments ---------- */
+const QUESTS_NG = [
+  { key: 'ng-carte', title: 'La carte de l’énergie', sub: 'Quatorze pays à placer, les producteurs et les grands consommateurs', q: 'Question 1', pages: 'p. 56-57', biome: 'default', icon: 'globe' },
+  { key: 'ng-terr', title: 'Alberta, Jamésie et Côte-Nord', sub: 'Où sont ces territoires et d’où vient leur énergie', q: 'Questions 2 et 3', pages: 'p. 52-53, 60-61 et 75-76', biome: 'snow', icon: 'map' },
+  { key: 'ng-sources', title: 'Les sources d’énergie', sub: 'Hydrocarbures, renouvelable ou non, carburant ou électricité', q: 'Questions 4 et 5', pages: 'p. 52-53', biome: 'default', icon: 'baril' },
+  { key: 'ng-infra', title: 'Du puits à la prise de courant', sub: 'Les infrastructures à chaque étape et le réseau de distribution', q: 'Questions 6 et 13', pages: 'p. 64-65 et 78', biome: 'default', icon: 'pylone' },
+  { key: 'ng-quebec', title: 'Le Québec, géant de l’hydroélectricité', sub: 'Caractéristiques naturelles, Hydro-Québec, vrai ou faux', q: 'Questions 7, 8 et 12', pages: 'p. 64, 76 et 79', biome: 'rain', icon: 'barrage' },
+  { key: 'ng-cons', title: 'Les conséquences de l’exploitation', sub: 'Sables bitumineux, hydroélectricité ou les deux', q: 'Question 11', pages: 'p. 71 à 73 et 82 à 84', biome: 'default', icon: 'usine' },
+  { key: 'ng-solutions', title: 'Problèmes et pistes de solution', sub: 'La consommation d’hydrocarbures et les biocarburants', q: 'Questions 9 et 10', pages: 'p. 86 à 88', biome: 'default', icon: 'ampoule' }
+];
+const NG_ITEMS_BASE = NG_PAYS.map(p => ['ng-p-' + p.k, 'ng-carte', 'Carte : ' + p.l + ', ' + p.name]).concat([
+  ['ng-islande', 'ng-carte', 'Le pays qui n’est pas producteur d’hydrocarbures'], ['ng-top5', 'ng-carte', 'Les cinq grands consommateurs par habitant'],
+  ['ng-continent', 'ng-terr', 'Les territoires : sur quel continent'], ['ng-pays', 'ng-terr', 'Les territoires : dans quel pays'],
+  ['ng-src-ab', 'ng-terr', 'Alberta : principale source d’énergie'], ['ng-src-qc', 'ng-terr', 'Jamésie et Côte-Nord : principale source d’énergie'],
+  ['ng-res-ab', 'ng-terr', 'Alberta : ressource naturelle'], ['ng-res-qc', 'ng-terr', 'Jamésie et Côte-Nord : ressource naturelle'],
+  ['ng-hydro3', 'ng-sources', 'Les trois types d’hydrocarbures']
+], NG_SRC.map(s => ['ng-s-' + s.k, 'ng-sources', s.name + ' : type et utilisation']),
+Object.keys(NG_INFRA).map(k => ['ng-i-' + k, 'ng-infra', NG_INFRA[k].terr + ' : ' + NG_INFRA[k].etape.toLowerCase()]), [
+  ['ng-reseau', 'ng-infra', 'Pourquoi un vaste réseau de distribution'],
+  ['ng-riv', 'ng-quebec', 'Caractéristique naturelle : les rivières'], ['ng-rel', 'ng-quebec', 'Caractéristique naturelle : le relief et le sol'], ['ng-cli', 'ng-quebec', 'Caractéristique naturelle : le climat'],
+  ['ng-hq', 'ng-quebec', 'La société d’État'], ['ng-gouv', 'ng-quebec', 'À qui appartient la société d’État']
+], NG_VF.map(v => ['ng-' + v.k, 'ng-quebec', `Vrai ou faux ${v.l}) : ` + ({ a: 'l’Alberta et l’autonomie', b: 'l’électricité du Québec suffit', c: 'd’où vient l’électricité du Québec', d: 'les énergies de l’Alberta' }[v.l])]),
+NG_CONS.map(c => ['ng-c-' + c.k, 'ng-cons', c.name]), [
+  ['ng-pb-ges', 'ng-solutions', 'Problème : les gaz à effet de serre'], ['ng-pb-res', 'ng-solutions', 'Problème : les réserves'], ['ng-pb-acc', 'ng-solutions', 'Problème : les accidents'],
+  ['ng-so-red', 'ng-solutions', 'Solution : réduire la consommation'], ['ng-so-rem', 'ng-solutions', 'Solution : remplacer les hydrocarbures'], ['ng-bio', 'ng-solutions', 'Un désavantage des biocarburants']
+]);
+const NG_PRE = ['ng-', 'n2-', 'n3-'];
+const ngLv = (id, L) => NG_PRE[L - 1] + id.slice(3);
+const ngLevelOf = key => Math.max(1, NG_PRE.indexOf(key.slice(0, 3)) + 1);
+const ITEMS_NG = NG_ITEMS_BASE.map(([id, quest, label]) => ({ id, quest, label }));
+const NG_Q2 = { carte: ['La carte de l’énergie, à écrire', 'Écris le nom de chaque pays sans choix de réponses'], terr: ['Alberta, Jamésie et Côte-Nord, à écrire', 'Le tableau de la question 3 à remplir'], sources: ['Les sources d’énergie, à écrire', 'Nomme les hydrocarbures et complète le tableau'], infra: ['Du puits à la prise de courant, à écrire', 'Le tableau des infrastructures à remplir'], quebec: ['Le Québec et l’hydroélectricité, à écrire', 'Complète les phrases du corrigé et corrige les énoncés'], cons: ['Les conséquences, à écrire', 'Sables bitumineux, hydroélectricité ou les deux ?'], solutions: ['Problèmes et solutions, à écrire', 'Complète les mots clés'] };
+const NG_Q3 = { carte: ['La carte de l’énergie, de mémoire', 'Une carte vide : touche chaque pays sans repère'], terr: ['Alberta, Jamésie et Côte-Nord, de mémoire', 'Tu rédiges tes réponses au complet'], sources: ['Les sources d’énergie, de mémoire', 'Contre la montre, puis à l’envers'], infra: ['Du puits à la prise de courant, de mémoire', 'Deux infrastructures par étape quand il y en a plusieurs'], quebec: ['Le Québec et l’hydroélectricité, de mémoire', 'Tu rédiges et tu corriges les énoncés'], cons: ['Les conséquences, de mémoire', 'Retrouve toutes les conséquences toi-même'], solutions: ['Problèmes et solutions, de mémoire', 'Tu rédiges comme sur ta copie'] };
+const ngQuests = L => QUESTS_NG.map(q => { const s = q.key.slice(3), t = L === 2 ? NG_Q2[s] : NG_Q3[s]; return Object.assign({}, q, { key: NG_PRE[L - 1] + s, fiche: q.key, title: t[0], sub: t[1] }); });
+const QUESTS_NG2 = ngQuests(2), QUESTS_NG3 = ngQuests(3);
+const ngItems = L => ITEMS_NG.map(i => ({ id: ngLv(i.id, L), quest: ngLv(i.quest, L), label: i.label }));
+const ITEMS_NG2 = ngItems(2), ITEMS_NG3 = ngItems(3);
+const NG_SCENE = { carte: 'ocean', terr: 'snow', sources: 'city', infra: 'forest', quebec: 'snow', cons: 'forest', solutions: 'city' };
+QUESTS_NG.concat(QUESTS_NG2, QUESTS_NG3).forEach(q => { SCENE_BIOME[q.key] = NG_SCENE[q.key.slice(3)]; });
+
+/* =========================================================
+   JEUX DU CHAPITRE
+   ========================================================= */
+// ----- La carte du document d'étude : 14 ronds à remplir -----
+// placer : on reçoit un pays, on touche son rond. nommer : un rond brille, on choisit le pays.
+// ecrire : un rond brille, on écrit le pays. muet : aucun rond, on touche le pays.
+const ngPins = full => NG_PAYS.map(p => { const on = p.p[0] === p.r[0] && p.p[1] === p.r[1]; return `<g class="ngpin${full ? ' ok' : ''}" data-k="${p.k}">${on ? '' : `<path d="M${p.p[0]} ${p.p[1]}L${p.r[0]} ${p.r[1]}"/><circle class="d" cx="${p.p[0]}" cy="${p.p[1]}" r="3.4"/>`}<circle class="r" cx="${p.r[0]}" cy="${p.r[1]}" r="17"/><text x="${p.r[0]}" y="${p.r[1] + 7}">${full ? p.l : ''}</text></g>`; }).join('');
+GAMES.epingles = (stage, s, api) => {
+  const list = (s.keep ? s.keys.slice() : shuffle(s.keys)).map(ngP), N = list.length, by = {}; let i = -1, cur = null, tries = 0, lock = true, close = false;
+  const place = s.mode === 'placer', write = s.mode === 'ecrire', mute = s.mode === 'muet';
+  const head = el('<div class="panel fadein"><div class="qtitle"></div><p class="muted" style="margin-top:4px;font-weight:700"></p></div>'); stage.appendChild(head);
+  const wrap = el(mapMarkup('world', { over: mute ? '' : ngPins() })); wrap.classList.add('ngmap'); stage.appendChild(wrap);
+  const ctl = mapCtl(wrap, 'world', Object.assign({ maxZoom: 10 }, write ? { full: false } : {}, place || mute ? {} : { focus: () => cur ? cur.r : [500, 250] }));
+  const tip = el('<div class="fact ngtip" style="visibility:hidden">.</div>'); stage.appendChild(tip);
+  const zone = el('<div></div>'); stage.appendChild(zone);
+  const pin = k => $(`.ngpin[data-k="${k}"]`, ctl.fx), path = p => $(`path.c[data-id="${p.id}"]`, wrap);
+  const say = h => { tip.style.visibility = 'visible'; tip.innerHTML = h; };
+  if (place) { zone.innerHTML = `<div class="nglist">${NG_PAYS.map(p => `<span data-k="${p.k}"><b>${p.l}</b>${p.name}</span>`).join('')}</div>`; }
+  const title = h => { $('.qtitle', head).innerHTML = h; const f = $('.fullq', wrap); if (f) f.innerHTML = h; $('p', head).textContent = `${i + 1} sur ${N}`; };
+  const fill = (p, ok) => { const g = pin(p.k); if (!g) return; g.classList.remove('ask'); g.classList.add(ok ? 'ok' : 'ko'); $('text', g).textContent = p.l; const c = $(`.nglist [data-k="${p.k}"]`, zone); if (c) { c.classList.remove('now'); c.classList.add(ok ? 'ok' : 'ko'); } };
+  const done = ok => {
+    lock = true; by[cur.k] = ok; const p = cur;
+    if (mute) { path(p).classList.add(ok ? 'good' : 'glow'); ctl.tween([p.p[0] - 170, p.p[1] - 85, 340], 450); setTimeout(() => { if (wrap.isConnected) mapLabel(ctl, p.p[0], p.p[1] - 10, p.name, 16); }, 470); }
+    else fill(p, ok);
+    if (ok) { tone(700, 0, .08, 'triangle', .07); tone(1050, .07, .1, 'triangle', .07); } else if (!mute || tries) { sfx('bad'); buzz(30); }
+    say(`${ok ? '<b>Oui.</b>' : '<b>Regarde bien.</b>'} <b>${p.l} · ${p.name}</b> : ${p.ou}.`);
+    if (!mute) zone.innerHTML = place ? zone.innerHTML : '';
+    if (api.exam) { setTimeout(next, ok ? 600 : 1000); return; }
+    if (ok) { setTimeout(next, mute ? 1300 : 1000); return; }
+    const b = el('<div class="row ngnext"><span class="grow"></span><button class="btn sm">J’ai vu, on continue</button></div>'); tip.appendChild(b); $('button', b).onclick = () => { sfx('tap'); b.remove(); next(); };
+  };
+  const next = () => {
+    if (!wrap.isConnected) return;
+    if (mute && cur) { $('.labels', ctl.fx).innerHTML = ''; path(cur).classList.remove('good', 'glow'); path(cur).classList.add('found'); ctl.tween([0, 0, 1000], 350); }
+    i++; tries = 0; close = false; cur = list[i]; if (document.body.classList.contains('mapfull')) tip.style.visibility = 'hidden';
+    if (!cur) { const g = list.filter(p => by[p.k]).length, bad = list.filter(p => !by[p.k]); api.result(list.map(p => ({ id: s.pre + 'p-' + p.k, ok: by[p.k] })), { explain: `${g} sur ${N}.` + (bad.length ? ` À revoir sur la carte : ${bad.map(p => `<b>${p.l}</b> ${p.name} (${p.ou})`).join(' ; ')}.` : '') }); return; }
+    lock = false;
+    if (place) {
+      title(`Où va la lettre <span class="nglet">${cur.l}</span> ${cur.name} ? Touche son rond.`);
+      $$('.nglist span', zone).forEach(c => c.classList.toggle('now', c.dataset.k === cur.k));
+    } else if (mute) title(`Touche <span class="hl">${cur.art}</span>.`);
+    else {
+      pin(cur.k).classList.add('ask'); title(`Quel pays va avec le rond qui brille ?`);
+      if (ctl.px() > 1.5) ctl.tween([cur.r[0] - 190, cur.r[1] - 95, 380], 400); // petit écran : on s'approche
+      if (write) {
+        zone.innerHTML = `<div class="row"><input class="txt" style="flex:1;min-width:190px" placeholder="Nom du pays" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done"><button class="btn" id="ngok">Valider</button><button class="btn alt sm" id="ngidk">Je ne sais pas</button></div>`;
+        const inp = $('input', zone), p = cur;
+        const sub = () => { if (lock || cur !== p) return; if (!inp.value.trim()) { inp.focus(); return; } const m = matchAns(inp.value, p.syn, false, p.strict); done(m.ok); };
+        $('#ngok', zone).onclick = sub; $('#ngidk', zone).onclick = () => { if (!lock) done(false); }; inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); sub(); } });
+        if (i > 0) inp.focus({ preventScroll: true });
+      } else {
+        const near = NG_PAYS.filter(p => p !== cur).map(p => ({ p, d: Math.hypot(p.r[0] - cur.r[0], p.r[1] - cur.r[1]) })).sort((a, b) => a.d - b.d).map(x => x.p);
+        const opts = shuffle([cur].concat(near.slice(0, 2), shuffle(near.slice(2)).slice(0, 1)));
+        zone.innerHTML = `<div class="opts">${opts.map(p => `<button class="opt" data-k="${p.k}">${p.name}</button>`).join('')}</div>`;
+        const p0 = cur; $$('.opt', zone).forEach(b => b.onclick = () => { if (lock || cur !== p0) return; lock = true; const ok = b.dataset.k === p0.k; b.classList.add(ok ? 'good' : 'bad'); if (!ok) $(`.opt[data-k="${p0.k}"]`, zone).classList.add('good'); setTimeout(() => done(ok), ok ? 250 : 700); });
+      }
+    }
+  };
+  ctl.inner.addEventListener('click', ev => {
+    if (lock || !cur || !(place || mute)) return;
+    const pt = ctl.pt(ev), u = ctl.px();
+    if (place) {
+      const near = NG_PAYS.filter(p => by[p.k] === undefined).map(p => ({ p, d: Math.hypot(p.r[0] - pt.x, p.r[1] - pt.y) / u })).sort((a, b) => a.d - b.d);
+      if (near[0].d > Math.max(30, 17 / u + 10)) { ripple(ctl, pt); sfx('tap'); say('Touche un des <b>ronds vides</b> de la carte.'); return; }
+      if (near[1] && near[1].d - near[0].d < 8 && near[1].d < 34) { const a = near[0].p.r, b = near[1].p.r; ctl.tween([(a[0] + b[0]) / 2 - 110, (a[1] + b[1]) / 2 - 55, 220], 350); say('C’est serré ici : je m’approche. Touche maintenant le bon rond.'); return; }
+      const p = near[0].p;
+      if (p === cur) { done(tries === 0); return; }
+      tries++; const g = pin(p.k); g.classList.add('bad'); setTimeout(() => g.classList.remove('bad'), 900); sfx('bad'); buzz(30);
+      if (api.exam || tries >= 2) { done(false); return; }
+      say(`Ce rond-là, c’est <b>${p.art}</b>. ${cap(cur.art)} : ${cur.ou}. Essaie encore.`);
+    } else {
+      const small = ['qa', 'is'].includes(cur.k), hits = hitsNear(ev, 'path.c'), tgt = path(cur), d = Math.hypot(cur.p[0] - pt.x, cur.p[1] - pt.y) / u;
+      const brush = r => [0, 1, 2, 3, 4, 5, 6, 7].some(a => document.elementFromPoint(ev.clientX + r * Math.cos(a * Math.PI / 4), ev.clientY + r * Math.sin(a * Math.PI / 4)) === tgt);
+      if (hits.includes(tgt) || (small && close && d < 16)) { done(tries === 0); return; }
+      // le doigt est tout près du bon pays, mais la carte est trop petite pour trancher : on s'approche, sans pénalité
+      if (!close && (small ? d < 28 : brush(7) || brush(13))) { close = true; ctl.tween([pt.x - 90, pt.y - 45, 180], 350); say('C’est serré ici : je m’approche. Touche maintenant le pays.'); return; }
+      if (!hits.length) { ripple(ctl, pt); sfx('tap'); say('Là, c’est de l’eau. Zoome avec + si c’est petit.'); return; }
+      tries++; const h = hits[0]; h.classList.add('bad'); setTimeout(() => h.classList.remove('bad'), 900); sfx('bad'); buzz(30);
+      if (api.exam || tries >= 2) { done(false); return; }
+      const n = COUNTRY_FR[h.dataset.id]; say(`${n ? `Ça, c’est <b>${n}</b>. ` : 'Pas ce pays-là. '}${cap(cur.art)} : ${cur.ou}. Essaie encore.`);
+    }
+  });
+  next();
+};
+
+// ----- Cocher les bonnes réponses dans une liste (le nombre à cocher est donné) -----
+GAMES.coche = (stage, s, api) => {
+  const list = s.keep ? s.list.slice() : shuffle(s.list), sel = new Set();
+  stage.appendChild(el(`<div class="panel fadein"><div class="qtitle">${s.title}</div>${s.sub ? `<p class="muted" style="margin-top:4px">${s.sub}</p>` : ''}</div>`));
+  const box = el(`<div class="ngcoche${s.small ? ' small' : ''}"></div>`); stage.appendChild(box);
+  const bar = el(`<div class="row"><span class="grow muted" style="font-weight:800" id="cn">0 / ${s.need}</span><button class="btn" id="chk" disabled>Vérifier</button></div>`); stage.appendChild(bar);
+  list.forEach((c, i) => { const b = el(`<button class="opt chk"><span class="box"></span><span>${esc(c.text)}</span></button>`); b.onclick = () => { if (box.dataset.lock) return; if (sel.has(i)) sel.delete(i); else sel.add(i); b.classList.toggle('sel', sel.has(i)); sfx('tap'); $('#cn', bar).textContent = `${sel.size} / ${s.need}`; $('#chk', bar).disabled = sel.size !== s.need; }; box.appendChild(b); });
+  $('#chk', bar).onclick = () => {
+    if (box.dataset.lock) return; box.dataset.lock = 1; $('#chk', bar).disabled = true;
+    list.forEach((c, i) => { const b = box.children[i]; b.classList.remove('sel'); if (c.ok) b.classList.add('good'); else if (sel.has(i)) b.classList.add('bad'); });
+    const ok = list.every((c, i) => !!c.ok === sel.has(i)); if (ok) burstAt(box, 24);
+    const res = s.item ? [{ id: s.item, ok }] : list.map((c, i) => ({ id: c.id, ok: sel.has(i), y: c.ok })).filter(r => r.y && r.id && (!s.only || s.only.includes(r.id))).map(r => ({ id: r.id, ok: r.ok }));
+    setTimeout(() => api.result(res, { explain: s.explain }), 600);
+  };
+};
+
+// ----- Le tableau à cocher du document d'étude (une ligne par élément) -----
+GAMES.grille = (stage, s, api) => {
+  stage.appendChild(el(`<div class="panel fadein"><div class="qtitle">${s.title}</div>${s.sub ? `<p class="muted" style="margin-top:4px">${s.sub}</p>` : ''}</div>`));
+  const box = el('<div class="nggrille"></div>'); stage.appendChild(box); let lock = false;
+  const bar = el('<div class="row"><span class="grow muted" style="font-weight:800" id="cn"></span><button class="btn" id="chk" disabled>Vérifier</button></div>'); stage.appendChild(bar);
+  const rows = s.rows.map(r => {
+    const d = el(`<div class="panel ngrow"><b class="nglab">${r.icon ? icon(r.icon, 30) : ''}<span>${r.label}</span></b>${s.groups.map((g, gi) => `<div class="nggrp" data-g="${gi}">${g.opts.map(([k, l]) => `<button class="ngck" data-k="${k}"><span class="box"></span>${l}</button>`).join('')}</div>`).join('')}<p class="ngwhy"></p></div>`);
+    const v = new Set(); box.appendChild(d);
+    $$('.ngck', d).forEach(b => b.onclick = () => { if (lock) return; const k = b.dataset.k, g = s.groups[+b.parentNode.dataset.g]; if (v.has(k)) v.delete(k); else { if (!g.multi) g.opts.forEach(([o]) => v.delete(o)); v.add(k); } $$('.ngck', d).forEach(x => x.classList.toggle('sel', v.has(x.dataset.k))); sfx('tap'); upd(); });
+    return { r, d, v };
+  });
+  const full = x => s.groups.every(g => g.opts.some(([k]) => x.v.has(k)));
+  const upd = () => { const n = rows.filter(full).length; $('#cn', bar).textContent = `${n} ligne${n > 1 ? 's' : ''} sur ${rows.length}`; $('#chk', bar).disabled = n < rows.length; };
+  upd();
+  $('#chk', bar).onclick = () => {
+    if (lock) return; lock = true; $('#chk', bar).disabled = true; let bad = 0;
+    const res = rows.map(x => {
+      const ok = x.r.ok.length === x.v.size && x.r.ok.every(k => x.v.has(k)); if (!ok) bad++;
+      $$('.ngck', x.d).forEach(b => { const k = b.dataset.k, want = x.r.ok.includes(k); b.classList.remove('sel'); if (want) b.classList.add('good'); else if (x.v.has(k)) b.classList.add('bad'); });
+      x.d.classList.add(ok ? 'ok' : 'ko'); if (!ok && x.r.why) $('.ngwhy', x.d).innerHTML = x.r.why; return { id: x.r.id, ok };
+    });
+    if (!bad) burstAt(box, 26);
+    setTimeout(() => api.result(res, { explain: `${rows.length - bad} ligne${rows.length - bad > 1 ? 's' : ''} sur ${rows.length}.` + (bad ? ' Les bonnes cases sont en vert.' : '') + (s.explain ? '<br>' + s.explain : '') }), 600);
+  };
+};
+
+// ----- Le tableau à écrire du document d'étude -----
+// Une case : { id, label, any: [[synonymes], …], n, show } accepte n réponses différentes parmi « any » ;
+// ou { label, set: [{ id, name, syn }] } : toutes les réponses de la liste sont attendues, dans n'importe quel ordre.
+GAMES.tablo = (stage, s, api) => {
+  stage.appendChild(el(`<div class="panel fadein"><div class="qtitle">${s.title}</div>${s.intro ? `<p class="muted" style="margin-top:4px">${s.intro}</p>` : ''}</div>`));
+  const box = el('<div class="ngtablo"></div>'); stage.appendChild(box); const cells = []; let lock = false;
+  s.rows.forEach(r => {
+    const d = el(`<div class="panel ngtrow">${r.label ? `<b class="nglab">${r.icon ? icon(r.icon, 30) : ''}<span>${r.label}</span></b>` : ''}<div class="ngcells" style="--n:${r.cells.length}"></div></div>`); box.appendChild(d);
+    r.cells.forEach(c => { const n = c.set ? c.set.length : (c.n || 1); const x = el(`<div class="ngcell"><span>${c.label}</span>${Array.from({ length: n }, () => '<input class="txt" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">').join('')}<p class="ngwhy"></p></div>`); $('.ngcells', d).appendChild(x); cells.push({ c, x, inps: $$('input', x) }); });
+  });
+  const bar = el('<div class="row"><span class="grow"></span><button class="btn" id="chk">Vérifier</button></div>'); stage.appendChild(bar);
+  const all = cells.flatMap(c => c.inps); all.forEach((inp, i) => inp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); if (i < all.length - 1) all[i + 1].focus(); else check(); } }));
+  const check = () => {
+    if (lock) return; lock = true; $('#chk', bar).disabled = true; const res = [], fixes = [];
+    cells.forEach(({ c, x, inps }) => {
+      const want = c.set ? c.set.map(e => ({ id: e.id, name: e.name, syn: e.syn, strict: e.strict })) : c.any.map(a => ({ name: a[0], syn: a, strict: c.strict })), used = new Set(); let bad = 0;
+      inps.forEach(inp => { inp.disabled = true; let hit = -1, m = null; want.some((w, k) => { if (used.has(k)) return false; const t = matchAns(inp.value, w.syn, false, w.strict); if (t.ok) { hit = k; m = t; return true; } return false; }); if (hit >= 0) { used.add(hit); inp.classList.add('ok'); if (m.near && norm(inp.value) !== norm(want[hit].name) && !want[hit].syn.some(y => norm(y) === norm(inp.value))) { fixes.push(`On écrit : <b>${esc(want[hit].name)}</b>`); inp.value = want[hit].name; } } else { inp.classList.add('ko'); bad++; } });
+      if (c.set) want.forEach((w, k) => { if (!s.only || s.only.includes(w.id)) res.push({ id: w.id, ok: used.has(k) }); }); else res.push({ id: c.id, ok: !bad });
+      if (bad) $('.ngwhy', x).innerHTML = `Corrigé : <b>${c.show || (c.set ? c.set.map(e => e.name).join(' ; ') : c.any.map(a => cap(a[0])).join(' OU '))}</b>`;
+    });
+    const by = {}; res.forEach(r => { by[r.id] = (by[r.id] === undefined ? true : by[r.id]) && r.ok; }); const out = Object.keys(by).map(id => ({ id, ok: by[id] }));
+    const g = out.filter(r => r.ok).length; if (g === out.length) burstAt(box, 26);
+    setTimeout(() => api.result(out, { explain: `${g} sur ${out.length}.` + (fixes.length ? ' ' + fixes.join(' · ') + '.' : '') + (s.explain ? '<br>' + s.explain : '') }), 500);
+  };
+  $('#chk', bar).onclick = check;
+};
+
+// ----- Trier dans des paniers quand plusieurs cartes notent le même élément : réussi si toutes ses cartes le sont -----
+GAMES.trin = (stage, s, api) => GAMES.sort(stage, s, Object.assign({}, api, { result: (rs, info) => { const by = {}; rs.forEach(r => { by[r.id] = (by[r.id] === undefined ? true : by[r.id]) && r.ok; }); api.result(Object.keys(by).map(id => ({ id, ok: by[id] })), info); } }));
+
+/* ---------- Banque de questions (quiz éclair) ----------
+   id = élément du niveau 1 ; m = choix de réponses ; c = à écrire. */
+function NGBANK() {
+  const B = [], add = (id, m, c) => B.push({ id: 'ng-' + id, m, c: c || null, map: false });
+  const mcq = (q, correct, pool, explain, fixed) => ({ kind: 'mcq', q, correct, explain, options: fixed || shuffle([correct].concat(shuffle(pool.filter(w => w !== correct)).slice(0, 3))) });
+  const typ = (q, a, explain, o) => Object.assign({ kind: 'type', q, a, explain }, o || {});
+  const names = NG_PAYS.map(p => p.name), top = NG_TOP.map(k => ngP(k).name), off = names.filter(n => !top.includes(n)), topX = ngX(`Les cinq pays : <b>${top.join(', ')}</b>.`, 'trois pays froids du Nord (Canada, Islande, Norvège) et deux pays chauds du Moyen-Orient (Arabie saoudite, Qatar).');
+  // Question 1
+  const isX = ngX('<b>Islande</b>.', 'les 13 autres pays de ta carte produisent des hydrocarbures.');
+  add('islande', () => mcq('Parmi les 14 pays de ta carte, lequel n’est <b>pas</b> un pays producteur d’hydrocarbures ?', 'Islande', names, isX), () => typ('Parmi les 14 pays de ta carte, lequel n’est <b>pas</b> un pays producteur d’hydrocarbures ?', ['Islande'], isX, { ph: 'Nom du pays', strict: true }));
+  add('islande', () => mcq('L’Islande, sur ta carte, c’est le pays qui…', 'ne produit pas d’hydrocarbures', ['produit le plus de pétrole', 'se trouve au Moyen-Orient', 'a les plus grands sables bitumineux'], isX), () => typ('Treize des 14 pays de ta carte produisent des hydrocarbures. Écris le nom de l’autre.', ['Islande'], isX, { ph: 'Nom du pays', strict: true }));
+  add('top5', () => mcq('Lequel de ces pays se classe parmi les plus grands consommateurs d’énergie <b>par habitant</b>, d’après le corrigé ?', pick(top), off, topX), () => { const m = pick(NG_TOP); return typ(`Il manque un des cinq plus grands consommateurs d’énergie par habitant : ${NG_TOP.filter(k => k !== m).map(k => ngP(k).name).join(', ')} et… ?`, ngP(m).syn, topX, { ph: 'Nom du pays', strict: !!ngP(m).strict }); });
+  add('top5', () => { const c = pick(off); return mcq('Lequel ne fait <b>pas</b> partie des cinq pays du corrigé (plus grands consommateurs d’énergie par habitant) ?', c, [], topX, shuffle([c].concat(shuffle(top).slice(0, 3)))); });
+  // Questions 2 et 3
+  add('continent', () => mcq('Sur quel continent se situent les territoires énergétiques de l’Alberta, de la Côte-Nord et de la Jamésie ?', 'Amérique du Nord', ['Amérique du Sud', 'Europe', 'Asie'], ngX(NGC.situe)), () => typ('Sur quel continent se situent les territoires énergétiques de l’Alberta, de la Côte-Nord et de la Jamésie ?', ['Amérique du Nord'], ngX(NGC.situe), { ph: 'Le continent' }));
+  add('pays', () => mcq('Dans quel pays se situent les territoires énergétiques de l’Alberta, de la Côte-Nord et de la Jamésie ?', 'Canada', ['États-Unis', 'Norvège', 'Russie'], ngX(NGC.situe)), () => typ('Dans quel pays se situent les territoires énergétiques de l’Alberta, de la Côte-Nord et de la Jamésie ?', ['Canada'], ngX(NGC.situe), { ph: 'Le pays' }));
+  const E4 = ['L’énergie fossile', 'L’énergie hydraulique', 'L’énergie solaire', 'L’énergie éolienne'];
+  add('src-ab', () => mcq('Quelle est la principale source d’énergie de l’<b>Alberta</b> ?', E4[0], E4, ngX(NGC.srcAb, 'fossile, parce que le pétrole vient de matière organique enfouie depuis des millions d’années.')), () => typ('La principale source d’énergie de l’<b>Alberta</b> est l’énergie…', ['fossile', 'énergie fossile', 'fossiles'], ngX(NGC.srcAb)));
+  add('src-qc', () => mcq('Quelle est la principale source d’énergie de la <b>Jamésie</b> et de la <b>Côte-Nord</b> ?', E4[1], E4, ngX(NGC.srcQc, 'hydraulique veut dire « par la force de l’eau ».')), () => typ('La principale source d’énergie de la <b>Jamésie</b> et de la <b>Côte-Nord</b> est l’énergie…', ['hydraulique', 'énergie hydraulique', 'hydroélectrique'], ngX(NGC.srcQc)));
+  const resX = ngX(NGC.resAb, 'les deux réponses sont bonnes : les sables bitumineux contiennent du pétrole, et le pétrole vient de matière organique (plantes et organismes) enfouie dans le sol.');
+  const abA = ['sables bitumineux', 'sable bitumineux', 'pétrole', 'sables bitumineux (pétrole)', 'matière organique', 'matière organique emmagasinée dans la croûte terrestre'];
+  add('res-ab', () => mcq('Quelle ressource naturelle est à la base de l’énergie en <b>Alberta</b> ?', 'Les sables bitumineux (pétrole)', ['L’eau des rivières', 'Le vent', 'Les rayons du soleil'], resX), () => typ('Quelle ressource naturelle est à la base de l’énergie en <b>Alberta</b> ?', abA, resX));
+  add('res-ab', () => mcq('L’énergie fossile vient de…', 'la matière organique emmagasinée dans la croûte terrestre', ['l’eau qui coule dans les rivières', 'la chaleur du Soleil', 'la force du vent'], resX));
+  add('res-qc', () => mcq('Quelle ressource naturelle est à la base de l’énergie en <b>Jamésie</b> et sur la <b>Côte-Nord</b> ?', 'L’eau', ['Le pétrole', 'Le charbon', 'Le gaz naturel'], ngX(NGC.resQc)), () => typ('Quelle ressource naturelle est à la base de l’énergie en <b>Jamésie</b> et sur la <b>Côte-Nord</b> ?', ['eau'], ngX(NGC.resQc)));
+  // Questions 4 et 5
+  const H3 = ['Pétrole', 'Gaz naturel', 'Charbon'], noH = ['Biomasse', 'Énergie solaire', 'Énergie hydraulique'], hX = ngX(`Trois types d’hydrocarbures : ${NGC.hydro3}`, 'ce sont des énergies fossiles, donc non renouvelables.');
+  add('hydro3', () => mcq('Lequel est un <b>hydrocarbure</b> ?', pick(H3), noH, hX), () => { const m = pick(H3); return typ(`Les trois types d’hydrocarbures : ${H3.filter(x => x !== m).join(', ').toLowerCase()} et… ?`, m === 'Gaz naturel' ? ['gaz naturel', 'gaz'] : [m.toLowerCase()], hX); });
+  add('hydro3', () => { const c = pick(noH); return mcq('Lequel n’est <b>pas</b> un hydrocarbure ?', c, [], hX, shuffle([c].concat(H3))); });
+  NG_SRC.forEach(o => {
+    const x = ngX(ngRow(o), o.t === 'N' ? 'non renouvelable : une fois brûlé, il n’en revient pas avant des millions d’années.' : 'renouvelable : la nature en redonne sans arrêt.');
+    add('s-' + o.k, () => mcq(`<b>${o.art}</b> : quel type d’énergie et quelle utilisation ?`, ngCombo(o), [], x, NG_COMBOS), () => typ(`<b>${o.art}</b> : énergie renouvelable ou non renouvelable ?`, [ngType(o)], x));
+    add('s-' + o.k, () => mcq(`<b>${o.art}</b> : à quoi ça sert, d’après le tableau ?`, o.u === 'CE' ? 'Carburant et électricité' : 'Électricité seulement', [], x, ['Carburant seulement', 'Électricité seulement', 'Carburant et électricité']), () => typ(`<b>${o.art}</b> : écris toutes les utilisations du tableau (carburant, électricité ou les deux).`, o.u === 'CE' ? ['carburant et électricité', 'électricité et carburant', 'les deux', 'carburant, électricité', 'électricité, carburant'] : ['électricité', 'électricité seulement'], x));
+  });
+  // Questions 6 et 13
+  const allInf = Object.keys(NG_INFRA).flatMap(k => NG_INFRA[k].list.map(x => [k, x[0]]));
+  Object.keys(NG_INFRA).forEach(k => {
+    const o = NG_INFRA[k], x = ngX(ngInfraLine(k), { 'ab-ext': 'extraire, c’est sortir le pétrole du sol.', 'ab-tra': 'la raffinerie change le pétrole brut en essence et en d’autres produits.', 'ab-dis': 'distribuer, c’est amener le pétrole jusqu’aux clients, par tuyau ou par train.', 'qc-ext': 'le barrage retient l’eau et sa force.', 'qc-tra': 'dans la centrale, la force de l’eau devient de l’électricité.', 'qc-dis': 'distribuer, c’est amener l’électricité jusqu’aux maisons. Attention : le transformateur est ici, pas à l’étape « transformation ».' }[k]);
+    add('i-' + k, () => mcq(`<b>${o.terr}</b> : quelle infrastructure sert à l’étape « ${o.etape.toLowerCase()} » ?`, pick(o.list)[0], allInf.filter(a => a[0] !== k).map(a => a[1]), x), () => typ(`<b>${o.terr}</b> : nomme une infrastructure de l’étape « ${o.etape.toLowerCase()} ».`, o.list.flatMap(a => a[1]), x, { show: ngOu(k) }));
+    add('i-' + k, () => { const n = pick(o.list)[0]; return mcq(`<b>${n}</b> : c’est à quelle étape ?`, o.etape === 'Transformation' ? 'Transformation' : o.etape === 'Distribution' ? 'Distribution' : 'Extraction ou production', [], x, ['Extraction ou production', 'Transformation', 'Distribution']); });
+  });
+  const rX = ngX(NGC.reseau, 'les grands barrages sont dans le Nord (Jamésie, Côte-Nord), mais la plupart des gens vivent dans le sud du Québec.');
+  add('reseau', () => mcq('Pourquoi un vaste réseau de distribution d’électricité est-il nécessaire au Québec ?', 'Parce que les centres de production sont très loin de la majorité des consommateurs', ['Parce que le Québec achète toute son électricité ailleurs', 'Parce que l’électricité voyage seulement par bateau', 'Parce que les barrages sont tous construits dans les villes'], rX), () => typ('Les centres de production d’hydroélectricité sont situés très … de la majorité des consommateurs.', ['loin', 'éloignés', 'éloigné'], rX));
+  // Questions 7, 8 et 12
+  add('riv', () => mcq('Quelle caractéristique des <b>rivières</b> du Québec aide à produire de l’hydroélectricité ?', 'Elles sont nombreuses et ont un fort débit', ['Elles sont rares et presque à sec', 'Elles coulent toutes sous la terre', 'Elles sont salées'], ngX(NGC.riv, 'le débit, c’est la quantité d’eau qui passe : plus il y en a, plus il y a de force.')), () => typ('« Le Québec possède beaucoup de rivières à fort … »', ['débit'], ngX(NGC.riv)));
+  add('rel', () => mcq('Le relief et le sol du <b>Bouclier canadien</b> sont…', 'un relief accidenté et un sol imperméable', ['un relief plat et un sol qui absorbe l’eau', 'un relief accidenté et un sol qui absorbe l’eau', 'un relief plat et un sol imperméable'], ngX(NGC.rel, 'accidenté : plein de pentes, donc l’eau descend avec force. Imperméable : l’eau ne s’enfonce pas, elle reste dans les réservoirs.')), () => typ('« Le relief du Bouclier canadien est accidenté et son sol est … »', ['imperméable'], ngX(NGC.rel, 'l’eau ne s’enfonce pas dans le sol.'), { strict: true }));
+  add('rel', () => mcq('Un sol <b>imperméable</b>, c’est un sol…', 'que l’eau ne traverse pas', ['que l’eau traverse facilement', 'toujours gelé', 'sans aucune roche'], ngX(NGC.rel)), () => typ('« Le relief du … canadien est accidenté et son sol est imperméable. »', ['Bouclier'], ngX(NGC.rel)));
+  add('cli', () => mcq('Qu’est-ce que le <b>climat</b> du Québec permet ?', 'De recevoir des précipitations toute l’année', ['D’avoir du soleil jour et nuit', 'De ne jamais avoir de neige', 'De garder les rivières à sec l’été'], ngX(NGC.cli, 'pluie ou neige, il tombe de l’eau à chaque saison : les réservoirs se remplissent.')), () => typ('« Le climat permet de recevoir des … toute l’année. »', ['précipitations', 'précipitation'], ngX(NGC.cli)));
+  const hqX = ngX(NGC.hq + ' ' + NGC.gouv, 'une société d’État, c’est une entreprise qui appartient au gouvernement.');
+  add('hq', () => mcq('Quelle société d’État est responsable de la production, du transport et de la distribution de l’électricité au Québec ?', 'Hydro-Québec', ['Hydro-Jamésie', 'Énergie Côte-Nord', 'Électricité Canada'], hqX), () => typ('Nomme la société d’État responsable de la production, du transport et de la distribution de l’électricité au Québec.', ['Hydro-Québec'], hqX));
+  add('gouv', () => mcq('À qui appartient Hydro-Québec ?', 'Au gouvernement du Québec', ['Au gouvernement du Canada', 'À une compagnie privée', 'Aux villes du Québec'], hqX), () => typ('Hydro-Québec appartient au…', ['gouvernement du Québec', 'gouvernement québécois', 'au gouvernement du Québec'], hqX));
+  NG_VF.forEach(v => add(v.k, () => { const alt = Math.random() < .5; const t = alt ? (v.ok ? v.n : v.c) : v.t, vrai = alt ? !v.ok : v.ok; return mcq(`Vrai ou faux ? « ${t} »`, vrai ? 'Vrai' : 'Faux', [], ngX(v.c, v.mots), ['Vrai', 'Faux']); },
+    { vfa: () => typ('« L’Alberta est en situation d’… énergétique. »', ['autonomie'], ngX(NGC.vfa, NG_VF[0].mots)), vfb: () => typ('L’électricité produite au Québec est-elle suffisante pour les besoins de tous les Québécois ? Écris oui ou non.', ['oui'], ngX(NGC.vfb)), vfc: () => typ('« L’électricité au Québec est majoritairement produite par la force … »', ['hydraulique', 'de l’eau', 'hydraulique de l’eau'], ngX(NGC.vfc)), vfd: () => typ('« L’Alberta produit aussi de l’énergie à partir d’… et de barrages hydroélectriques. »', ['éoliennes', 'éolienne'], ngX(NGC.vfd)) }[v.k]));
+  // Question 11
+  NG_CONS.forEach(c => { const x = ngX(ngConsLine(c), c.why.charAt(0).toLowerCase() + c.why.slice(1)), o3 = ['Les sables bitumineux seulement', 'L’hydroélectricité seulement', 'Les deux'];
+    add('c-' + c.k, () => mcq(`<b>${c.name}</b> : c’est une conséquence de l’exploitation de quelle énergie ?`, c.w === 'SH' ? o3[2] : c.w === 'S' ? o3[0] : o3[1], [], x, o3), () => typ(`<b>${c.name}</b> : sables bitumineux, hydroélectricité ou les deux ?`, c.w === 'SH' ? ['les deux', '2', 'sables bitumineux et hydroélectricité', 'hydroélectricité et sables bitumineux'] : c.w === 'S' ? ['sables bitumineux', 'les sables bitumineux', 'sable bitumineux'] : ['hydroélectricité', 'l’hydroélectricité'], x)); });
+  // Questions 9 et 10
+  const pX = ngX(`Les problèmes : <b>${NGC.ges}</b>, <b>${NGC.res.toLowerCase()}</b>, <b>${NGC.acc.toLowerCase()}</b>.`), noP = ['La hausse des réserves de pétrole', 'La baisse des gaz à effet de serre', 'La disparition des éoliennes'];
+  add('pb-ges', () => mcq('Lequel est un problème engendré par la consommation des hydrocarbures ?', 'La production de gaz à effet de serre', noP, pX), () => typ('Que veulent dire les lettres <b>GES</b> ?', ['gaz à effet de serre', 'gaz à effets de serre'], pX));
+  add('pb-res', () => mcq('Les hydrocarbures sont non renouvelables. Quel problème est-ce que ça cause si on en consomme beaucoup ?', 'L’épuisement des réserves', noP, pX), () => typ('Un problème de la consommation des hydrocarbures : « Épuisement des … »', ['réserves', 'réserve'], pX));
+  add('pb-acc', () => mcq('Lequel est un autre problème lié aux hydrocarbures, d’après le corrigé ?', 'Les risques élevés d’accidents', noP, pX), () => typ('Un problème de la consommation des hydrocarbures : « Risques élevés d’… »', ['accidents', 'accident'], pX));
+  const sX = ngX(`Deux pistes : <b>réduire la consommation d’énergie</b> et <b>remplacer les hydrocarbures par de l’énergie renouvelable</b>.`);
+  add('so-red', () => mcq('Prendre le transport en commun ou rouler en véhicule électrique, c’est un exemple de quelle piste de solution ?', 'Réduire la consommation d’énergie', ['Augmenter la consommation de pétrole', 'Extraire plus de charbon', 'Construire plus de raffineries'], ngX(NGC.reduire)), () => typ('Une piste de solution : « Réduire la … d’énergie. »', ['consommation'], ngX(NGC.reduire)));
+  add('so-red', () => mcq('Un appareil « moins <b>énergivore</b> », c’est un appareil qui…', 'consomme moins d’énergie', ['consomme plus d’énergie', 'fonctionne au pétrole', 'produit de l’électricité'], ngX(NGC.reduire)));
+  add('so-rem', () => mcq('Par quoi peut-on <b>remplacer</b> les hydrocarbures ?', 'Par de l’énergie renouvelable', ['Par d’autres énergies fossiles', 'Par plus de gaz naturel', 'Par plus de charbon'], sX), () => typ('Une piste de solution : « Remplacer les hydrocarbures par de l’énergie … »', ['renouvelable', 'énergie renouvelable'], sX));
+  add('bio', () => mcq('Quel est un <b>désavantage</b> des biocarburants ?', 'Les céréales utilisées ne servent pas à l’alimentation humaine', ['Ils sont faits avec des sables bitumineux', 'Ils ne peuvent pas servir de carburant', 'Ils épuisent les réserves de charbon'], ngX(NGC.bio, 'on met de la nourriture dans les réservoirs pendant que des gens ont faim.')), () => typ('Pour produire les biocarburants, on utilise des … qui ne servent pas à l’alimentation humaine.', ['céréales', 'céréale'], ngX(NGC.bio)));
+  return B;
+}
+
+/* ---------- Constructeurs d'étapes ---------- */
+// Une question de la banque, tirée au hasard pour cet élément (niveau 1)
+function ngMcq(quest, qn, id, exam) { const mk = () => { const Q = pick(NGBANK().filter(e => e.id === 'ng-' + id.slice(3))).m(); const st = mcqStep({ quest, qnum: qn, item: id, q: Q.q, correct: Q.correct, options: Q.options, explain: Q.explain }); if (Q.options.length < 4) { st.options = Q.options; st.answer = Q.options.indexOf(Q.correct); } st.subset = exam ? null : () => mk(); return st; }; return mk(); }
+// Une étape qui se refait avec les éléments ratés seulement
+const ngRe = (exam, make) => { const mk = ids => { const st = make(ids); if (st) st.subset = exam ? null : f => { const l = ids.filter(id => f.includes(id)); return l.length ? mk(l) : null; }; return st; }; return mk; };
+const NG_RECALL = {
+  top5: { title: 'Nomme les <b>cinq pays</b> de ta carte qui se classent parmi les plus grands consommateurs d’énergie par habitant.', sub: 'Écris-en un, touche « Ajouter », et ainsi de suite.', placeholder: 'Un pays…', list: NG_TOP.map(k => ({ name: ngP(k).name, syn: ngP(k).syn, strict: ngP(k).strict })), extra: NG_PAYS.filter(p => !NG_TOP.includes(p.k)).flatMap(p => p.syn), extraMsg: 'pas dans les cinq du corrigé', need: 5, label: 'Les cinq pays du corrigé', unit: 'pays', tip: 'Truc de l’appli : trois pays froids du Nord (Canada, Islande, Norvège) et deux pays du Moyen-Orient (Arabie saoudite, Qatar).' },
+  hydro3: { title: 'Nomme les <b>trois types d’hydrocarbures</b>.', sub: 'Écris-en un, touche « Ajouter ».', placeholder: 'Un hydrocarbure…', list: [{ name: 'Pétrole', syn: ['pétrole'] }, { name: 'Gaz naturel', syn: ['gaz naturel', 'gaz'] }, { name: 'Charbon', syn: ['charbon'] }], extra: ['biomasse', 'solaire', 'hydraulique', 'éolienne', 'uranium', 'nucléaire'], extraMsg: 'ce n’est pas un hydrocarbure', need: 3, label: 'Les trois du corrigé', unit: 'hydrocarbures' }
+};
+const ngUseA = s => s.u === 'CE' ? ['carburant et électricité', 'électricité et carburant', 'carburant, électricité', 'électricité, carburant', 'les deux'] : ['électricité', 'électricité seulement', 'produire de l’électricité'];
+
+function buildQuestNG(key, focus, exam) {
+  const L = ngLevelOf(key), P = NG_PRE[L - 1], th = key.slice(3);
+  const inc = id => !focus || focus.has(P + id), steps = [], push = s => { if (s) steps.push(s); };
+  const M = (id, qn) => inc(id) && push(ngMcq(key, qn, P + id, exam));
+  const R = (id, qn, cfg) => inc(id) && push(asRecall(key, qn, P + id, cfg, exam));
+  const ids = l => l.filter(inc).map(x => P + x);
+  const Re = (list, make) => { const l = ids(list); if (l.length) push(ngRe(exam, make)(l)); };
+  const W = (o, lines) => { const l = lines.filter(x => x && inc(x[0])).map(x => x[1]); if (l.length) push(writeStep(Object.assign({ quest: key, exam }, o, { lines: l }))); };
+  const E = (o, fields) => { const l = fields.filter(f => inc(f.id.slice(3))); if (l.length) push(essayStep(Object.assign({ quest: key }, o), l, exam)); };
+  const t = (a, id, o) => T(a, P + id, o);
+
+  if (th === 'carte') {
+    const mode = k => L === 1 ? (!exam && seenN(P + 'p-' + k) % 2 ? 'nommer' : 'placer') : L === 2 ? 'ecrire' : 'muet';
+    const map = ks => Re(ks.map(k => 'p-' + k), l => ({ type: 'epingles', quest: key, qnum: 'Q1', pre: P, mode: mode(ks[0]), keys: l.map(id => id.slice(5)) }));
+    if (exam || L === 3) map(NG_PAYS.map(p => p.k)); else NG_REG.forEach(map);
+    if (L === 1) {
+      M('islande', 'Q1');
+      if (inc('top5')) push(ngRe(exam, () => ({ type: 'coche', quest: key, qnum: 'Q1', item: P + 'top5', keep: true, small: true, need: 5, title: 'Coche les <b>cinq</b> pays qui se classent parmi les plus grands consommateurs d’énergie <b>par habitant</b> dans le monde.', list: NG_PAYS.map(p => ({ text: p.name, ok: NG_TOP.includes(p.k) })), explain: ngX(`<b>${NG_TOP.map(k => ngP(k).name).join('</b>, <b>')}</b>.`, 'trois pays froids du Nord et deux pays du Moyen-Orient. Les États-Unis et la Chine n’y sont pas : la question dit « par habitant ».') }))([P + 'top5']));
+    } else {
+      W({ qnum: 'Q1', title: 'Le pays à part', intro: L === 2 ? 'Les 14 pays : ' + NG_PAYS.map(p => p.name).join(', ') + '.' : '', explain: ngX('<b>Islande</b>.') }, [['islande', ['Le seul pays de la carte qui n’est pas un producteur d’hydrocarbures : ', t(['Islande'], 'islande', { strict: true }), '.']]]);
+      R('top5', 'Q1', L === 3 ? asTimed(NG_RECALL.top5, 60) : NG_RECALL.top5);
+    }
+  }
+
+  if (th === 'terr') {
+    if (L === 1) {
+      M('continent', 'Q2'); M('pays', 'Q2');
+      Re(['src-ab', 'src-qc'], l => ({ type: 'grille', quest: key, qnum: 'Q3', title: 'Quelle est la <b>principale source d’énergie</b> de chaque territoire ?', groups: [{ opts: [['F', 'Énergie fossile'], ['H', 'Énergie hydraulique']] }], rows: [{ id: P + 'src-ab', label: 'Alberta', icon: 'baril', ok: ['F'], why: ngNote(NGC.srcAb) }, { id: P + 'src-qc', label: 'Jamésie et Côte-Nord', icon: 'barrage', ok: ['H'], why: ngNote(NGC.srcQc) }].filter(r => l.includes(r.id)), explain: ngNote(NGC.srcAb + ' ' + NGC.srcQc) }));
+      Re(['res-ab', 'res-qc'], l => ({ type: 'match', quest: key, qnum: 'Q3', title: 'Quelle <b>ressource naturelle</b> est à la base de l’énergie de chaque territoire ?', sub: 'Touche un territoire, puis touche sa ressource.', rows: shuffle([{ id: P + 'res-ab', text: 'Alberta', to: 'sable', why: ngNote(NGC.resAb) }, { id: P + 'res-qc', text: 'Jamésie et Côte-Nord', to: 'eau', why: ngNote(NGC.resQc) }].filter(r => l.includes(r.id))), targets: shuffle([{ key: 'sable', label: 'Sables bitumineux (pétrole)', icon: 'baril' }, { key: 'eau', label: 'Eau', icon: 'goutte' }, { key: 'soleil', label: 'Soleil', icon: 'soleil' }]), hint: 'Pas celle-là. L’Alberta a une énergie fossile ; la Jamésie et la Côte-Nord ont une énergie hydraulique.' }));
+    }
+    if (L === 2) {
+      W({ qnum: 'Q2', title: 'Où se situent les territoires énergétiques de l’Alberta, de la Côte-Nord et de la Jamésie ?', explain: ngNote(NGC.situe) }, [['continent', ['Continent : ', t(['Amérique du Nord'], 'continent')]], ['pays', ['Pays : ', t(['Canada'], 'pays')]]]);
+      Re(['src-ab', 'res-ab', 'src-qc', 'res-qc'], l => ({ type: 'tablo', quest: key, qnum: 'Q3', title: 'Remplis le tableau sur les sources d’énergie en Alberta et au Québec.', explain: ngNote(`Alberta : énergie fossile ; ${NGC.resAb} Jamésie et Côte-Nord : énergie hydraulique ; eau.`), rows: [['ab', 'Alberta', 'baril', ['fossile', 'énergie fossile', 'fossiles'], ['sables bitumineux', 'sable bitumineux', 'pétrole', 'sables bitumineux (pétrole)', 'matière organique', 'matière organique emmagasinée dans la croûte terrestre'], 'Sables bitumineux (pétrole) OU matière organique emmagasinée dans la croûte terrestre'], ['qc', 'Jamésie et Côte-Nord', 'barrage', ['hydraulique', 'énergie hydraulique', 'hydroélectrique', 'hydroélectricité'], ['eau'], 'Eau']].map(([k, lab, ic, a, b, show]) => ({ label: lab, icon: ic, cells: [l.includes(P + 'src-' + k) && { id: P + 'src-' + k, label: 'Principale source : énergie…', any: [a] }, l.includes(P + 'res-' + k) && { id: P + 'res-' + k, label: 'Ressource naturelle à la base', any: [b], show }].filter(Boolean) })).filter(r => r.cells.length) }));
+    }
+    if (L === 3) {
+      E({ qnum: 'Q2', title: 'Où se situent les territoires énergétiques de l’Alberta, de la Côte-Nord et de la Jamésie ?' }, [{ id: 'n3-continent', label: 'Sur quel continent ?', rows: 1, model: '<b>Amérique du Nord</b>.', keys: [KI('l’Amérique du Nord', ['amerique du nord'])] }, { id: 'n3-pays', label: 'Dans quel pays ?', rows: 1, model: '<b>Canada</b>.', keys: [KI('le Canada', ['canada'])] }]);
+      E({ qnum: 'Q3', title: 'Les sources d’énergie : l’<b>Alberta</b>' }, [{ id: 'n3-src-ab', label: 'Quelle est sa principale source d’énergie ?', rows: 1, model: '<b>Énergie fossile</b>.', keys: [KI('énergie fossile', ['fossile'])] }, { id: 'n3-res-ab', label: 'Quelle ressource naturelle est à la base de cette énergie ?', rows: 2, model: NGC.resAb, keys: [KI('les sables bitumineux (pétrole) ou la matière organique', ['bitumineu', 'petrole', 'matiere organique'])] }]);
+      E({ qnum: 'Q3', title: 'Les sources d’énergie : la <b>Jamésie</b> et la <b>Côte-Nord</b>' }, [{ id: 'n3-src-qc', label: 'Quelle est leur principale source d’énergie ?', rows: 1, model: '<b>Énergie hydraulique</b>.', keys: [KI('énergie hydraulique', ['hydraulique', 'hydroelectri'])] }, { id: 'n3-res-qc', label: 'Quelle ressource naturelle est à la base de cette énergie ?', rows: 1, model: NGC.resQc, keys: [KI('l’eau', ['eau'])] }]);
+    }
+  }
+
+  if (th === 'sources') {
+    const S6 = NG_SRC.map(s => 's-' + s.k), piege = 'Truc de l’appli : dans ce tableau, le <b>charbon</b> est le seul non renouvelable qui ne sert pas de carburant, et la <b>biomasse</b> est la seule renouvelable qui en est un aussi.';
+    const gr = () => Re(S6, l => ({ type: 'grille', quest: key, qnum: 'Q5', title: 'Coche le type d’énergie et l’utilisation qu’on en fait.', sub: 'Pour l’utilisation, il peut y avoir une ou deux cases.', groups: [{ opts: [['R', 'Renouvelable'], ['N', 'Non renouvelable']] }, { multi: true, opts: [['C', 'Carburant'], ['E', 'Électricité']] }], rows: NG_SRC.filter(s => l.includes(P + 's-' + s.k)).map(s => ({ id: P + 's-' + s.k, label: s.name, icon: s.icon, ok: [s.t].concat(s.u.split('')), why: ngNote(ngRow(s)) })), explain: piege }));
+    if (L === 1) {
+      if (inc('hydro3')) push(ngRe(exam, () => ({ type: 'coche', quest: key, qnum: 'Q4', item: P + 'hydro3', need: 3, title: 'Coche les <b>trois</b> types d’hydrocarbures.', list: [['Pétrole', 1], ['Gaz naturel', 1], ['Charbon', 1], ['Biomasse', 0], ['Énergie solaire', 0], ['Énergie hydraulique', 0]].map(([text, ok]) => ({ text, ok: !!ok })), explain: ngX(NGC.hydro3, 'les hydrocarbures sont des énergies fossiles, enfouies dans le sol.') }))([P + 'hydro3']));
+      gr();
+    }
+    if (L === 2) {
+      R('hydro3', 'Q4', NG_RECALL.hydro3);
+      const tab5 = src => Re(src.map(s => 's-' + s.k), l => ({ type: 'tablo', quest: key, qnum: 'Q5', title: 'Écris le type d’énergie et l’utilisation qu’on en fait.', intro: 'Type : renouvelable ou non renouvelable. Utilisation : carburant, électricité ou « carburant et électricité ».', explain: piege, rows: src.filter(s => l.includes(P + 's-' + s.k)).map(s => ({ label: s.name, icon: s.icon, cells: [{ id: P + 's-' + s.k, label: 'Type', any: [[ngType(s)]] }, { id: P + 's-' + s.k, label: 'Utilisation', any: [ngUseA(s)] }] })) }));
+      tab5(NG_SRC.slice(0, 3)); tab5(NG_SRC.slice(3));
+    }
+    if (L === 3) {
+      R('hydro3', 'Q4', asTimed(NG_RECALL.hydro3, 30));
+      Re(S6, l => { const src = k => { const s = NG_SRC.find(x => x.k === k); return { id: P + 's-' + k, name: s.name, syn: { petrole: ['pétrole'], hydraulique: ['hydraulique', 'énergie hydraulique', 'hydroélectricité', 'eau'], solaire: ['solaire', 'énergie solaire', 'soleil'], charbon: ['charbon'], gaz: ['gaz naturel', 'gaz'], biomasse: ['biomasse'] }[k] }; };
+        const cells = [['Non renouvelables, carburant <b>et</b> électricité (2)', ['petrole', 'gaz']], ['Non renouvelable, électricité <b>seulement</b> (1)', ['charbon']], ['Renouvelables, électricité <b>seulement</b> (2)', ['hydraulique', 'solaire']], ['Renouvelable, carburant <b>et</b> électricité (1)', ['biomasse']]].filter(c => c[1].some(k => l.includes(P + 's-' + k)));
+        return { type: 'tablo', quest: key, qnum: 'Q5', only: l, title: 'Le tableau à l’envers : quelle énergie va dans chaque case ?', intro: 'Les six énergies du tableau, sans la liste. Le nombre à trouver est entre parenthèses.', rows: cells.map(([label, ks]) => ({ cells: [{ label, set: ks.map(src) }] })), explain: NG_SRC.map(ngRow).join(' ') }; });
+    }
+  }
+
+  if (th === 'infra') {
+    const kAb = ['ab-ext', 'ab-tra', 'ab-dis'], kQc = ['qc-ext', 'qc-tra', 'qc-dis'], I = k => 'i-' + k;
+    const tri = ks => Re(ks.map(I), l => ({ type: 'trin', quest: key, qnum: 'Q6', title: `${NG_INFRA[ks[0]].terr} : à quelle étape sert chaque infrastructure ?`, buckets: ks.map(k => ({ key: k, label: NG_INFRA[k].etape, hint: { 'ab-ext': 'Sortir le pétrole du sol', 'ab-tra': 'Le changer en produits utiles', 'ab-dis': 'L’amener aux clients', 'qc-ext': 'Retenir l’eau et sa force', 'qc-tra': 'Changer la force de l’eau en électricité', 'qc-dis': 'L’amener jusqu’aux maisons' }[k] })), cards: shuffle(ks.filter(k => l.includes(P + I(k))).flatMap(k => NG_INFRA[k].list.map(x => ({ id: P + I(k), text: x[0], bucket: k })))), explain: ks.map(k => `${NG_INFRA[k].etape} : <b>${ngOu(k)}</b>.`).join(' ') }));
+    const tab = (ks, deux) => Re(ks.map(I), l => ({ type: 'tablo', quest: key, qnum: 'Q6', title: deux ? 'Le tableau des infrastructures, de mémoire' : 'Indique une infrastructure nécessaire à chaque étape.', intro: deux ? 'Quand il y a deux cases, écris deux infrastructures différentes.' : 'Une seule réponse par case.', explain: ks.filter(k => l.includes(P + I(k))).map(ngInfraLine).join('<br>'), rows: [['Pétrole en Alberta', 'baril', 'ab'], ['Hydroélectricité au Québec', 'barrage', 'qc']].map(([label, ic, t2]) => ({ label, icon: ic, cells: ks.filter(k => k.startsWith(t2) && l.includes(P + I(k))).map(k => ({ id: P + I(k), label: NG_INFRA[k].etape, any: NG_INFRA[k].list.map(x => [x[0]].concat(x[1])), n: deux ? Math.min(2, NG_INFRA[k].list.length) : 1, show: ngOu(k) })) })).filter(r => r.cells.length) }));
+    if (L === 1) { tri(kAb); tri(kQc); M('reseau', 'Q13'); }
+    if (L === 2) { tab(kAb.concat(kQc)); W({ qnum: 'Q13', title: 'Pourquoi un vaste réseau de distribution d’électricité est-il nécessaire au Québec ?', explain: ngX(NGC.reseau) }, [['reseau', ['Parce que les centres de ', t(['production'], 'reseau'), ' d’hydroélectricité sont situés très ', t(['loin'], 'reseau', { wide: false }), ' de la majorité des ', t(['consommateurs', 'consommateur'], 'reseau'), '.']]]); }
+    if (L === 3) { tab(kAb, true); tab(kQc, true); E({ qnum: 'Q13', title: 'Le réseau de distribution' }, [{ id: 'n3-reseau', label: 'Pourquoi un vaste réseau de distribution d’électricité est-il nécessaire au Québec ?', rows: 3, model: NGC.reseau, keys: [KI('les centres de production', ['production', 'centrale', 'barrage', 'produi']), KI('très loin', ['loin', 'eloign', 'distance']), KI('des consommateurs', ['consommat', 'population', 'ville', 'habitant', 'gens', 'maison', 'quebecois', 'monde', 'client'])] }]); }
+  }
+
+  if (th === 'quebec') {
+    if (L === 1) {
+      Re(['riv', 'rel', 'cli'], l => ({ type: 'coche', quest: key, qnum: 'Q7', only: l, need: 3, title: 'Coche les <b>trois</b> caractéristiques naturelles qui permettent au Québec d’être un grand producteur d’hydroélectricité.', list: [{ id: P + 'riv', text: NGC.riv, ok: true }, { id: P + 'rel', text: NGC.rel, ok: true }, { id: P + 'cli', text: NGC.cli, ok: true }, { text: 'Le Québec possède de grandes réserves de pétrole.' }, { text: 'Le relief est plat et le sol absorbe toute l’eau.' }, { text: 'Le climat est sec presque toute l’année.' }], explain: ngX(`${NGC.riv} ${NGC.rel} ${NGC.cli}`, 'beaucoup d’eau, des pentes pour lui donner de la force, un sol qui la garde.') }));
+      M('hq', 'Q8'); M('gouv', 'Q8');
+      Re(NG_VF.map(v => v.k), l => ({ type: 'swipe', quest: key, qnum: 'Q12', title: 'Vrai ou faux ?', left: { label: 'Faux', color: 'var(--warn)', icon: 'axe' }, right: { label: 'Vrai', color: 'var(--good)', icon: 'star' }, cardIcon: 'eclair', tip: 'Un seul des quatre énoncés du document est vrai : le b).', cards: shuffle(NG_VF.filter(v => l.includes(P + v.k))).map(v => ({ id: P + v.k, text: v.t, right: v.ok, why: v.ok ? v.mots : 'Corrigé : ' + v.c })) }));
+    }
+    if (L === 2) {
+      W({ qnum: 'Q7', title: 'Trois caractéristiques naturelles qui font du Québec un grand producteur d’hydroélectricité', explain: ngX(`${NGC.riv} ${NGC.rel} ${NGC.cli}`) }, [['riv', ['• Le Québec possède beaucoup de ', t(['rivières', 'rivière'], 'riv', { wide: false }), ' à fort ', t(['débit'], 'riv', { wide: false }), '.']], ['rel', ['• Le relief du ', t(['Bouclier'], 'rel', { wide: false }), ' canadien est ', t(['accidenté'], 'rel', { wide: false }), ' et son sol est ', t(['imperméable'], 'rel', { strict: true }), '.']], ['cli', ['• Le climat permet de recevoir des ', t(['précipitations', 'précipitation'], 'cli'), ' toute l’année.']]]);
+      W({ qnum: 'Q8', title: 'La société d’État', explain: ngNote(NGC.hq + ' ' + NGC.gouv) }, [['hq', ['Société d’État responsable de la production, du transport et de la distribution de l’électricité au Québec : ', t(['Hydro-Québec'], 'hq')]], ['gouv', ['Cette société d’État appartient au ', t(['gouvernement du Québec', 'gouvernement québécois'], 'gouv'), '.']]]);
+      W({ qnum: 'Q12', title: 'Vrai ou faux ? Complète les énoncés corrigés.', explain: 'Faux : a), c) et d). Vrai : b).' }, [['vfa', ['a) L’Alberta est plutôt en situation d’', t(['autonomie'], 'vfa'), ' énergétique.']], ['vfb', ['b) L’électricité produite au Québec est ', t(['suffisante', 'suffisant'], 'vfb', { strict: true }), ' pour combler les besoins de tous les Québécois.']], ['vfc', ['c) L’électricité au Québec est majoritairement produite par la force ', t(['hydraulique', 'de l’eau'], 'vfc'), '.']], ['vfd', ['d) L’Alberta produit aussi de l’énergie à partir d’', t(['éoliennes', 'éolienne'], 'vfd'), ' et de barrages ', t(['hydroélectriques', 'hydroélectrique'], 'vfd'), '.']]]);
+    }
+    if (L === 3) {
+      E({ qnum: 'Q7', title: 'Indique trois caractéristiques naturelles qui permettent au Québec d’être un grand producteur d’hydroélectricité.' }, [{ id: 'n3-riv', label: 'Pense aux <b>cours d’eau</b>', rows: 2, model: NGC.riv, keys: [KI('beaucoup de rivières', ['riviere', 'cours d eau', 'fleuve']), KI('à fort débit', ['debit', 'puissan', 'courant', 'force'])] }, { id: 'n3-rel', label: 'Pense au <b>relief</b> et au <b>sol</b>', rows: 2, model: NGC.rel, keys: [KI('un relief accidenté', ['accident', 'pente', 'montagn', 'denivel', 'chute']), KI('un sol imperméable', ['impermeable']), KI('le Bouclier canadien', ['bouclier'], true)] }, { id: 'n3-cli', label: 'Pense au <b>climat</b>', rows: 2, model: NGC.cli, keys: [KI('des précipitations', ['precipitation', 'pluie', 'neige']), KI('toute l’année', ['annee', 'saison', 'toujours', 'regulier'])] }]);
+      E({ qnum: 'Q8', title: 'La société d’État de l’électricité' }, [{ id: 'n3-hq', label: 'Comment se nomme la société d’État responsable de la production, du transport et de la distribution de l’électricité au Québec ?', rows: 1, model: NGC.hq, keys: [KI('Hydro-Québec', ['hydro quebec', 'hydroquebec'])] }, { id: 'n3-gouv', label: 'À qui appartient cette société d’État ?', rows: 1, model: 'Au <b>gouvernement du Québec</b>.', keys: [KI('au gouvernement du Québec', ['gouvernement', 'etat quebecois', 'etat du quebec'])] }]);
+      const F = { vfa: [KI('faux', ['faux']), KI('l’autonomie énergétique', ['autonom', 'suffi', 'independan'])], vfb: [KI('vrai', ['vrai'])], vfc: [KI('faux', ['faux']), KI('la force hydraulique', ['hydraulique', 'eau', 'hydroelectri', 'barrage'])], vfd: [KI('faux', ['faux']), KI('aussi des éoliennes', ['eolien', 'vent']), KI('et des barrages hydroélectriques', ['barrage', 'hydroelectri', 'hydraulique'])] };
+      const fv = v => ({ id: 'n3-' + v.k, label: `${v.l}) ${v.t}`, rows: 2, model: v.ok ? '<b>Vrai</b>.' : `<b>Faux</b>. ${v.c}`, keys: F[v.k] });
+      const o = { qnum: 'Q12', title: 'Vrai ou faux ? Corrige les énoncés qui sont faux.', intro: 'Écris « vrai » ou « faux ». Si c’est faux, ajoute l’énoncé corrigé.' };
+      E(o, NG_VF.slice(0, 2).map(fv)); E(o, NG_VF.slice(2).map(fv));
+    }
+  }
+
+  if (th === 'cons') {
+    const all = NG_CONS.map(c => 'c-' + c.k), tr = 'Truc de l’appli : les <b>deux</b> énergies émettent des gaz à effet de serre et abîment les milieux naturels. L’<b>inondation</b> va avec l’eau, donc avec l’hydroélectricité.';
+    if (L === 1) Re(all, l => ({ type: 'grille', quest: key, qnum: 'Q11', title: 'Coche les conséquences associées à l’exploitation de chaque type d’énergie.', sub: 'Une conséquence peut aller avec les deux.', groups: [{ multi: true, opts: [['S', 'Sables bitumineux'], ['H', 'Hydroélectricité']] }], rows: NG_CONS.filter(c => l.includes(P + 'c-' + c.k)).map(c => ({ id: P + 'c-' + c.k, label: c.name, ok: c.w.split(''), why: ngX(ngConsLine(c), c.why) })), explain: tr }));
+    if (L === 2) W({ qnum: 'Q11', title: 'Sables bitumineux, hydroélectricité ou les deux ?', intro: 'Écris « sables bitumineux », « hydroélectricité » ou « les deux ».', explain: tr }, NG_CONS.map(c => ['c-' + c.k, [c.name + ' : ', t(c.w === 'SH' ? ['les deux', '2', 'sables bitumineux et hydroélectricité', 'hydroélectricité et sables bitumineux'] : c.w === 'S' ? ['sables bitumineux', 'sable bitumineux'] : ['hydroélectricité', 'hydro'], 'c-' + c.k)]]));
+    if (L === 3) Re(all, l => ({ type: 'tablo', quest: key, qnum: 'Q11', only: l, title: 'Retrouve les cinq conséquences, de mémoire.', intro: 'Le nombre à trouver est entre parenthèses.', rows: [['Les sables bitumineux <b>seulement</b> (2)', 'S'], ['L’hydroélectricité <b>seulement</b> (1)', 'H'], ['<b>Les deux</b> (2)', 'SH']].map(([label, w]) => ({ w, cells: [{ label, set: NG_CONS.filter(c => c.w === w).map(c => ({ id: P + 'c-' + c.k, name: c.name, syn: c.syn })) }] })).filter(r => r.cells[0].set.some(e => l.includes(e.id))), explain: NG_CONS.map(ngConsLine).join('<br>') }));
+  }
+
+  if (th === 'solutions') {
+    if (L === 1) {
+      Re(['pb-ges', 'pb-res', 'pb-acc', 'so-red', 'so-rem'], l => ({ type: 'trin', quest: key, qnum: 'Q9', title: 'La consommation des hydrocarbures : problème ou piste de solution ?', buckets: [{ key: 'p', label: 'Problème' }, { key: 's', label: 'Piste de solution' }], cards: shuffle([['pb-ges', NGC.ges, 'p'], ['pb-res', NGC.res, 'p'], ['pb-acc', NGC.acc, 'p'], ['so-red', 'Véhicules hybrides ou électriques', 's'], ['so-red', 'Transport en commun', 's'], ['so-red', 'Appareils et bâtiments moins énergivores', 's'], ['so-rem', 'Remplacer les hydrocarbures par de l’énergie renouvelable', 's']].filter(c => l.includes(P + c[0])).map(([id, text, bucket]) => ({ id: P + id, text, bucket }))), explain: 'Trois problèmes : gaz à effet de serre, épuisement des réserves, accidents. Deux pistes : réduire la consommation d’énergie, remplacer les hydrocarbures.' }));
+      if (inc('bio')) push(seenN(P + 'bio') % 2 ? ngMcq(key, 'Q10', P + 'bio', exam) : asCircle(key, 'Q10', P + 'bio', 'Un désavantage des biocarburants. <span class="muted">Choisis les bons mots.</span>', ['Les ', { o: ['roches', 'céréales'], a: 1 }, ' utilisées pour produire les biocarburants ne servent pas à l’', { o: ['alimentation', 'électricité'], a: 0 }, ' humaine, alors qu’une partie de la population mondiale ne mange pas à sa ', { o: ['table', 'faim'], a: 1 }, '.'], ngX(NGC.bio), exam));
+    }
+    if (L === 2) {
+      W({ qnum: 'Q9', title: 'Problèmes engendrés par la consommation des hydrocarbures', explain: ngNote(`${NGC.ges} ; ${NGC.res.toLowerCase()} ; ${NGC.acc.toLowerCase()}.`) }, [['pb-ges', ['• Production de gaz à effet de ', t(['serre'], 'pb-ges', { wide: false }), ' (GES)']], ['pb-res', ['• ', t(['épuisement'], 'pb-res', { wide: false }), ' des ', t(['réserves', 'réserve'], 'pb-res', { wide: false })]], ['pb-acc', ['• Risques élevés d’', t(['accidents', 'accident'], 'pb-acc', { wide: false })]]]);
+      W({ qnum: 'Q9', title: 'Pistes de solution', explain: ngNote(NGC.reduire + ' ' + NGC.remplacer) }, [['so-red', ['• Réduire la ', t(['consommation'], 'so-red'), ' d’énergie (ex. : transport en ', t(['commun'], 'so-red', { wide: false }), ', appareils et bâtiments moins énergivores)']], ['so-rem', ['• Remplacer les hydrocarbures par de l’énergie ', t(['renouvelable'], 'so-rem')]]]);
+      W({ qnum: 'Q10', title: 'Un désavantage des biocarburants', explain: ngX(NGC.bio) }, [['bio', ['Les ', t(['céréales', 'céréale'], 'bio', { wide: false }), ' utilisées pour produire les biocarburants ne servent pas à l’', t(['alimentation'], 'bio'), ' humaine, alors qu’une partie de la population mondiale ne mange pas à sa ', t(['faim'], 'bio', { wide: false }), '.']]]);
+    }
+    if (L === 3) {
+      E({ qnum: 'Q9', title: 'Relève trois problèmes engendrés par la consommation des hydrocarbures dans le monde.' }, [{ id: 'n3-pb-ges', label: 'Un problème pour l’<b>air et le climat</b>', rows: 1, model: NGC.ges + '.', keys: [KI('les gaz à effet de serre', ['effet de serre', 'effets de serre', 'ges'])] }, { id: 'n3-pb-res', label: 'Un problème de <b>quantité</b>', rows: 1, model: NGC.res + '.', keys: [KI('l’épuisement des réserves', ['epuis', 'manqu', 'diminu', 'reserve', 'disparai', 'vid'])] }, { id: 'n3-pb-acc', label: 'Un problème de <b>sécurité</b>', rows: 1, model: NGC.acc + '.', keys: [KI('les accidents', ['accident', 'deversement', 'explosion'])] }]);
+      E({ qnum: 'Q9', title: 'Relève deux pistes de solution.' }, [{ id: 'n3-so-red', label: 'Une piste pour <b>utiliser moins</b> d’énergie (donne un exemple)', rows: 3, model: NGC.reduire, keys: [KI('réduire la consommation d’énergie', ['reduire', 'reduction', 'diminu', 'moins', 'economis', 'baisse']), KI('un exemple : véhicules hybrides ou électriques, transport en commun, appareils moins énergivores', ['hybride', 'electrique', 'transport', 'autobus', 'metro', 'energivore', 'appareil', 'batiment', 'covoiturage', 'velo'], true)] }, { id: 'n3-so-rem', label: 'Une piste pour <b>changer</b> d’énergie', rows: 2, model: NGC.remplacer, keys: [KI('l’énergie renouvelable', ['renouvelable', 'solaire', 'eolien', 'hydraulique', 'hydroelectri'])] }]);
+      E({ qnum: 'Q10', title: 'Les biocarburants' }, [{ id: 'n3-bio', label: 'Indique un désavantage de l’utilisation des biocarburants pour remplacer la consommation d’hydrocarbures.', rows: 3, model: NGC.bio, keys: [KI('les céréales', ['cereale', 'mais', 'ble', 'nourriture', 'culture']), KI('ne nourrissent pas les gens', ['alimentation', 'nourri', 'mange', 'aliment', 'faim', 'famine'])] }]);
+    }
+  }
+  return steps;
+}
+const buildExamNG = L => () => (L === 1 ? QUESTS_NG : L === 2 ? QUESTS_NG2 : QUESTS_NG3).flatMap(q => buildQuestNG(q.key, null, true));
+
+/* ---------- Fiches de révision ---------- */
+const ngWrap = svg => `<div class="asvgw">${svg}</div>`;
+const ngBand = (x, w, col, t) => `<rect x="${x}" y="0" width="${w}" height="30" fill="${col}"/><text x="${x + w / 2}" y="21" text-anchor="middle" font-size="16" font-weight="900" fill="#fff">${t}</text>`;
+const ngTx = (x, y, t, o = '') => `<text x="${x}" y="${y}" text-anchor="middle" font-size="14" font-weight="800" fill="#1d2330" ${o}>${t}</text>`;
+const ngPyl = (x, y, h) => `<g stroke="#4a5468" stroke-width="3" fill="none"><path d="M${x - 11} ${y}L${x} ${y - h}L${x + 11} ${y}M${x - 17} ${y - h + 14}H${x + 17}M${x - 7} ${y - h * .4}H${x + 7}"/></g>`;
+function ngSvgEau() { // l'hydroélectricité : du barrage à la maison (schéma, rien n'est à l'échelle)
+  return `<svg class="asvg" viewBox="0 0 760 262" role="img" aria-label="Du barrage à la maison : production, transformation, distribution" font-family="Nunito,system-ui,sans-serif"><rect width="760" height="262" fill="#d7efff"/>
+    ${ngBand(0, 250, '#1f6fb2', 'Production')}${ngBand(250, 150, '#b3541e', 'Transformation')}${ngBand(400, 360, '#2e7d32', 'Distribution')}
+    <path d="M0 200H760V262H0Z" fill="#8fbf6a"/><path d="M0 84H168V206H0Z" fill="#2f8cd6"/><path d="M0 84q14 -7 28 0t28 0t28 0t28 0t28 0t28 0V92H0Z" fill="#8fd0ff"/>
+    <path d="M168 70H196L244 206H168Z" fill="#b9c0c9" stroke="#5b6573" stroke-width="3"/><path d="M182 150L262 188" stroke="#2f8cd6" stroke-width="10"/><path d="M340 206q30 -10 60 0" stroke="#2f8cd6" stroke-width="8" fill="none"/>
+    <rect x="262" y="140" width="84" height="66" fill="#f1e4c3" stroke="#5b6573" stroke-width="3"/><path d="M308 148L290 176H304L298 198L320 168H306Z" fill="#f2b705" stroke="#8a5a00" stroke-width="1.5"/>
+    <path d="M346 152L430 96Q490 122 550 96Q590 116 622 150" stroke="#1d2330" stroke-width="2" fill="none"/>${ngPyl(430, 206, 124)}${ngPyl(550, 206, 124)}
+    <rect x="606" y="150" width="34" height="46" rx="4" fill="#9fb4c7" stroke="#4a5468" stroke-width="3"/><path d="M640 160L676 166" stroke="#1d2330" stroke-width="2"/>
+    <path d="M668 206V166L698 142L728 166V206Z" fill="#fff" stroke="#5b6573" stroke-width="3"/><path d="M660 170L698 138L736 170" fill="none" stroke="#b5391f" stroke-width="6"/><rect x="690" y="180" width="16" height="26" fill="#f2c335"/>
+    ${ngTx(112, 226, 'Barrage')}${ngTx(112, 244, 'hydroélectrique')}${ngTx(304, 226, 'Centrale')}${ngTx(304, 244, 'hydroélectrique')}${ngTx(488, 226, 'Ligne à haute tension,')}${ngTx(488, 244, 'pylônes et fils')}${ngTx(624, 226, 'Transformateur')}${ngTx(704, 244, 'Maisons')}</svg>`;
+}
+function ngSvgPetrole() { // le pétrole : du puits au client
+  return `<svg class="asvg" viewBox="0 0 760 262" role="img" aria-label="Du puits au client : extraction, transformation, distribution" font-family="Nunito,system-ui,sans-serif"><rect width="760" height="262" fill="#eef1f4"/>
+    ${ngBand(0, 290, '#7a3b12', 'Extraction')}${ngBand(290, 170, '#b3541e', 'Transformation')}${ngBand(460, 300, '#2e7d32', 'Distribution')}
+    <path d="M0 176H760V262H0Z" fill="#d9c79a"/><path d="M0 206H206V262H0Z" fill="#3b2a1e"/><path d="M0 206H206" stroke="#6b4a26" stroke-width="4"/>
+    <path d="M66 176V232" stroke="#9fb4c7" stroke-width="7"/><g stroke="#1d2330" stroke-width="6" fill="none"><path d="M96 176L112 108L128 176M62 106L158 124M66 106V176"/></g><path d="M56 94h14v26h-14z" fill="#b5391f"/><rect x="146" y="118" width="22" height="22" fill="#4a5468"/>
+    <ellipse cx="236" cy="190" rx="44" ry="13" fill="#6b4a26"/><ellipse cx="236" cy="187" rx="36" ry="9" fill="#8a6a3a"/>
+    <g fill="#9fb4c7" stroke="#4a5468" stroke-width="3"><rect x="316" y="96" width="22" height="80"/><rect x="348" y="76" width="18" height="100"/><rect x="378" y="118" width="56" height="58" rx="8"/></g><path d="M357 70q-10 -12 2 -22q12 -8 4 -14" stroke="#7a7f8c" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M434 164H744" stroke="#4a5468" stroke-width="10"/><path d="M500 164V178M580 164V178M660 164V178M730 164V178" stroke="#4a5468" stroke-width="5"/>
+    <path d="M470 128H756" stroke="#7a5032" stroke-width="4"/><g stroke="#1d2330" stroke-width="2"><rect x="500" y="96" width="44" height="26" fill="#b5391f"/><rect x="552" y="100" width="60" height="22" rx="10" fill="#1d2330"/><rect x="620" y="100" width="60" height="22" rx="10" fill="#1d2330"/></g><g fill="#4a5468"><circle cx="512" cy="124" r="5"/><circle cx="532" cy="124" r="5"/><circle cx="566" cy="124" r="5"/><circle cx="598" cy="124" r="5"/><circle cx="634" cy="124" r="5"/><circle cx="666" cy="124" r="5"/></g>
+    <text x="140" y="228" text-anchor="middle" font-size="14" font-weight="800" fill="#f6f3ea">Puits et chevalet</text><text x="140" y="246" text-anchor="middle" font-size="14" font-weight="800" fill="#f6f3ea">de pompage</text>${ngTx(258, 224, 'Bassin de')}${ngTx(258, 242, 'décantation')}${ngTx(378, 200, 'Raffinerie')}${ngTx(596, 86, 'Chemin de fer')}${ngTx(596, 202, 'Oléoduc')}</svg>`;
+}
+const ngTable = (heads, rows) => `<div class="ngscroll"><table class="ngtab"><thead><tr>${heads.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => i ? `<td>${c}</td>` : `<th scope="row">${c}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const ngYes = '<b class="ngx">X</b>', ngAns = t => `<p class="ans">${t}</p>`;
+FICHES['ng-carte'] = {
+  html: () => fSec('À savoir : les 14 pays de la carte', `<p class="muted">À l’examen, tu dois situer les pays A à N. Touche un nom pour voir son rond s’allumer.</p><div id="fmap" style="margin-top:12px"></div>
+      <div class="nglist big" style="margin-top:12px">${NG_PAYS.map(p => `<button data-k="${p.k}"><b>${p.l}</b>${p.name}</button>`).join('')}</div><p class="fact ngtip" id="fou" style="margin-top:10px">Commence par le Moyen-Orient (A, G, H, L) : c’est là que les pays sont serrés.</p>`)
+    + fSec('À savoir : les deux autres questions', `<p><b>Lequel n’est pas un pays producteur d’hydrocarbures ?</b></p>${ngAns('Islande.')}<p style="margin-top:12px"><b>Les cinq pays parmi les plus grands consommateurs d’énergie par habitant</b></p>${ngAns('Arabie saoudite, Canada, Islande, Norvège et Qatar.')}`)
+    + fTrick('<ul class="flist"><li><b>IraK</b> et <b>IraN</b> : dans l’alphabet, K vient avant N. Sur la carte aussi, de gauche à droite : l’Irak, puis l’Iran.</li><li>Les cinq grands consommateurs : <b>trois pays froids</b> du Nord (Canada, Islande, Norvège) et <b>deux pays du Moyen-Orient</b> (Arabie saoudite, Qatar).</li><li>L’<b>Islande</b> sert deux fois : elle ne produit pas d’hydrocarbures, mais elle consomme beaucoup d’énergie par habitant.</li><li>Piège : la Chine et les États-Unis ne sont pas dans les cinq. La question dit « <b>par habitant</b> ».</li></ul>'),
+  after: root => {
+    const box = $('#fmap', root); box.innerHTML = mapMarkup('world', { over: ngPins(true) }); $('.mapwrap', box).classList.add('ngmap'); const ctl = mapCtl($('.mapwrap', box), 'world', { maxZoom: 10 });
+    $$('.nglist button', root).forEach(b => b.onclick = () => { const p = ngP(b.dataset.k); sfx('tap'); $$('.nglist button', root).forEach(x => x.classList.toggle('now', x === b)); $$('.ngpin', ctl.fx).forEach(g => g.classList.toggle('ask', g.dataset.k === p.k)); $('#fou', root).innerHTML = `<b>${p.l} · ${p.name}</b> : ${p.ou}.`; ctl.tween([(p.p[0] + p.r[0]) / 2 - 260, (p.p[1] + p.r[1]) / 2 - 130, 520], 450); const r = box.getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) box.scrollIntoView({ block: 'center', behavior: LITE || REDUCED ? 'auto' : 'smooth' }); });
+  }
+};
+FICHES['ng-terr'] = { html: () => fSec('À savoir : où sont ces territoires', `<p><b>Alberta, Côte-Nord et Jamésie</b></p><div class="kv" style="margin-top:8px"><div><b>Continent</b><span>Amérique du Nord</span></div><div><b>Pays</b><span>Canada</span></div></div>`)
+  + fSec('À savoir : leur source d’énergie', ngTable(['Territoire énergétique', 'Principale source d’énergie', 'Ressource naturelle à la base'], [['Alberta', 'Énergie <b>fossile</b>', '<b>Sables bitumineux (pétrole)</b> OU matière organique emmagasinée dans la croûte terrestre'], ['Jamésie et Côte-Nord', 'Énergie <b>hydraulique</b>', '<b>Eau</b>']]))
+  + fTrick('<b>Fossile</b> : ça vient de vieux restes enfouis dans le sol, comme un fossile. <b>Hydraulique</b> : « hydro » veut dire eau, comme dans Hydro-Québec. La Jamésie et la Côte-Nord sont au Québec.') };
+FICHES['ng-sources'] = { html: () => fSec('À savoir : les trois types d’hydrocarbures', `<div class="reveal-list"><span class="got">Pétrole</span><span class="got">Gaz naturel</span><span class="got">Charbon</span></div>`)
+  + fSec('À savoir : le tableau des énergies', ngTable(['Énergie', 'Renou&shy;velable', 'Non renou&shy;velable', 'Carbu&shy;rant', 'Électri&shy;cité'], NG_SRC.map(s => [`<span class="ngti">${icon(s.icon, 24)}${s.name}</span>`, s.t === 'R' ? ngYes : '', s.t === 'N' ? ngYes : '', s.u === 'CE' ? ngYes : '', ngYes])))
+  + fTrick('<ul class="flist"><li>Les trois hydrocarbures sont <b>non renouvelables</b>. Les trois autres (hydraulique, solaire, biomasse) sont <b>renouvelables</b>.</li><li><b>Toutes</b> servent à faire de l’électricité : cette colonne est pleine.</li><li><b>Carburant</b> : seulement le <b>pétrole</b>, le <b>gaz naturel</b> et la <b>biomasse</b>.</li></ul>') };
+FICHES['ng-infra'] = { html: () => fSec('Le pétrole en Alberta', ngWrap(ngSvgPetrole())) + fSec('L’hydroélectricité au Québec', ngWrap(ngSvgEau()))
+  + fSec('À savoir : une infrastructure pour chaque étape', ngTable(['', 'Extraction ou production', 'Transfor&shy;mation', 'Distribution'], [['Pétrole en Alberta', ngOu('ab-ext'), ngOu('ab-tra'), ngOu('ab-dis')], ['Hydroélectricité au Québec', ngOu('qc-ext'), ngOu('qc-tra'), ngOu('qc-dis')]]) + '<p class="muted" style="margin-top:8px;font-size:15px">« OU » veut dire qu’une seule de ces réponses suffit dans la case.</p>')
+  + fSec('Pourquoi un vaste réseau de distribution au Québec ?', ngAns(NGC.reseau))
+  + fTrick('Piège : le <b>transformateur</b> va dans <b>Distribution</b>, pas dans Transformation. À l’étape Transformation, il n’y a qu’un mot à retenir par énergie : <b>raffinerie</b> pour le pétrole, <b>centrale</b> pour l’eau.') };
+FICHES['ng-quebec'] = { html: () => fSec('À savoir : trois caractéristiques naturelles', `<div class="kv"><div><b>L’eau</b><span>${NGC.riv}</span></div><div><b>Le relief et le sol</b><span>${NGC.rel}</span></div><div><b>Le climat</b><span>${NGC.cli}</span></div></div><p class="asmots"><b>Dans d’autres mots :</b> <b>débit</b>, la quantité d’eau qui passe ; <b>accidenté</b>, plein de pentes ; <b>imperméable</b>, que l’eau ne traverse pas ; <b>précipitations</b>, la pluie et la neige.</p>`)
+  + fSec('À savoir : la société d’État', `<p>Responsable de la production, du transport et de la distribution de l’électricité au Québec :</p>${ngAns('Hydro-Québec.')}<p style="margin-top:12px">À qui appartient-elle ?</p>${ngAns('Au gouvernement du Québec.')}`)
+  + fSec('À savoir : vrai ou faux', `<div class="kv ngvf">${NG_VF.map(v => `<div><b class="${v.ok ? 'pos' : 'neg'}">${v.l}) ${v.ok ? 'Vrai' : 'Faux'}</b><span>${v.ok ? v.t : `<i>${v.t}</i><br><b>Corrigé :</b> ${v.c}`}</span></div>`).join('')}</div>`)
+  + fTrick('Pour les trois caractéristiques, suis l’eau : elle <b>tombe du ciel</b> toute l’année (climat), elle <b>descend les pentes</b> sans s’enfoncer dans le sol (relief), elle <b>coule fort</b> dans les rivières (débit).') };
+FICHES['ng-cons'] = { html: () => fSec('À savoir : les conséquences de l’exploitation', ngTable(['Conséquences', 'Sables bitumineux', 'Hydro&shy;électricité'], NG_CONS.map(c => [c.name, c.w.includes('S') ? ngYes : '', c.w.includes('H') ? ngYes : ''])))
+  + fSec('Pour comprendre', `<div class="kv">${NG_CONS.map(c => `<div><b>${c.name}</b><span>${c.why}</span></div>`).join('')}</div><p class="muted" style="font-size:14px;margin-top:8px">Cette partie est une explication de l’appli. Pour l’examen, retiens les X du tableau.</p>`)
+  + fTrick('Retiens les <b>deux</b> qui vont partout : <b>gaz à effet de serre</b> et <b>milieux naturels</b>. Ensuite, l’<b>inondation</b> va avec l’eau (hydroélectricité). Les deux qui restent, <b>eau contaminée</b> et <b>déforestation</b>, vont avec les sables bitumineux.') };
+FICHES['ng-solutions'] = { html: () => fSec('À savoir : les problèmes et les pistes de solution', `<div class="two"><div><h4 class="neg">Problèmes</h4><ul class="flist"><li>${NGC.ges}</li><li>${NGC.res}</li><li>${NGC.acc}</li></ul></div><div><h4 class="pos">Pistes de solution</h4><ul class="flist"><li><b>Réduire</b> la consommation d’énergie (ex. : véhicules hybrides ou électriques, transport en commun, appareils et bâtiments moins énergivores)</li><li><b>Remplacer</b> les hydrocarbures par de l’énergie renouvelable</li></ul></div></div><p class="muted" style="font-size:15px;margin-top:8px">Le corrigé dit « exemples de réponses » : tes mots à toi sont acceptés si l’idée est là.</p>`)
+  + fSec('À savoir : un désavantage des biocarburants', ngAns(NGC.bio) + '<p class="asmots"><b>Dans d’autres mots :</b> un <b>biocarburant</b>, c’est un carburant fait avec des plantes, comme des céréales.</p>')
+  + fTrick('Les deux pistes commencent par <b>RÉ</b> et <b>RE</b> : <b>ré</b>duire et <b>re</b>mplacer. Les problèmes : l’<b>air</b> (gaz), le <b>stock</b> (réserves), la <b>sécurité</b> (accidents).') };
+
+/* =========================================================
    COURSE DES CARAVELLES — 2 à 4 joueurs sur un seul appareil,
    chacun son tour. Bonne réponse : la caravelle avance.
    Chaque joueur choisit son niveau : Matelot (choix de
@@ -4165,12 +4793,15 @@ const pick = a => a[Math.floor(Math.random() * a.length)];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const REDUCED = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-const APP_VERSION = "2026-11-28T17:50";
+const APP_VERSION = "2026-12-14T05:14";
 let LITE = false; // mode léger : moins d'animations, pour que tout reste fluide sur un appareil lent
 
 /* ---------- État et sauvegarde (reste sur l'appareil) ---------- */
 const KEY = 'expeditionForet.v1';
 const CHAPTERS = {
+  energie: { key: 'energie', level: 1, levelName: 'Étincelle', levelSub: 'Je reconnais : choix de réponses', reward: 'drops', subject: 'Géographie', title: 'Le territoire énergétique', date: '2026-12-17', quests: QUESTS_NG, items: ITEMS_NG, exam: buildExamNG(1), icon: 'eclair', nq: 13, fiches: true, bank: NGBANK, lv: ngLv, announceTxt: 'Trois niveaux, sept fiches de révision et les 13 questions du document d’étude.', trail: 'Des puits de l’Alberta jusqu’aux barrages de la Côte-Nord.' },
+  energie2: { key: 'energie2', base: 'energie', level: 2, levelName: 'Turbine', levelSub: 'J’écris les mots clés', reward: 'pencils', subject: 'Géographie', title: 'Le territoire énergétique', date: '2026-12-17', quests: QUESTS_NG2, items: ITEMS_NG2, exam: buildExamNG(2), icon: 'eclair', nq: 13, fiches: true, bank: NGBANK, lv: ngLv, trail: 'Niveau 2 : tu écris tes réponses, sans choix, comme à l’examen.' },
+  energie3: { key: 'energie3', base: 'energie', level: 3, levelName: 'Haute tension', levelSub: 'De mémoire : la réponse au complet', reward: 'picks', subject: 'Géographie', title: 'Le territoire énergétique', date: '2026-12-17', quests: QUESTS_NG3, items: ITEMS_NG3, exam: buildExamNG(3), icon: 'eclair', nq: 13, fiches: true, bank: NGBANK, lv: ngLv, trail: 'Niveau 3 : tu rédiges la réponse au complet, de mémoire, comme sur ta copie.' },
   europe: { key: 'europe', level: 1, levelName: 'Matelot', levelSub: 'Je reconnais : choix de réponses', reward: 'drops', race: true, subject: 'Histoire', title: 'L’expansion européenne dans le monde', date: '2026-11-27', quests: QUESTS_EU, items: ITEMS_EU, build: buildQuestEU, exam: buildExamEU, icon: 'boat', nq: 14, fiches: true, trail: 'Des caravelles du 15e siècle jusqu’au monde d’aujourd’hui.' },
   europe2: { key: 'europe2', base: 'europe', level: 2, levelName: 'Capitaine', levelSub: 'J’écris les mots clés', reward: 'pencils', race: true, subject: 'Histoire', title: 'L’expansion européenne dans le monde', date: '2026-11-27', quests: QUESTS_EU2, items: ITEMS_EU2, build: buildQuestEU2, exam: buildExamEU2, icon: 'boat', nq: 14, fiches: true, trail: 'Niveau 2 : tu écris tes réponses, sans choix et sans indice, comme à l’examen.' },
   europe3: { key: 'europe3', base: 'europe', level: 3, levelName: 'Amiral', levelSub: 'De mémoire : la réponse au complet', reward: 'picks', race: true, subject: 'Histoire', title: 'L’expansion européenne dans le monde', date: '2026-11-27', quests: QUESTS_EU3, items: ITEMS_EU3, build: buildQuestEU3, exam: buildExamEU3, icon: 'boat', nq: 14, fiches: true, trail: 'Niveau 3 : tu rédiges la réponse au complet, de mémoire, comme sur ta copie.' },
@@ -4184,8 +4815,8 @@ const ALL_ITEMS = Object.values(CHAPTERS).flatMap(c => c.items);
 const CH = () => CHAPTERS[S.chapter] || CHAPTERS.europe;
 const baseKey = () => CH().base || CH().key;
 const exDate = () => (S.examDates && S.examDates[baseKey()]) || CH().date;
-const buildAny = (key, focus) => /^a[s23]-/.test(key) ? buildQuestAS(key, focus) : key.startsWith('e3-') ? buildQuestEU3(key, focus) : key.startsWith('e2-') ? buildQuestEU2(key, focus) : key.startsWith('eu-') ? buildQuestEU(key, focus) : buildQuest(key, focus);
-const DEFAULT_STATE = () => ({ v: 1, chapter: 'europe', examDates: {}, seenChapters: ['europe'], onboarded: false, name: '', theme: 'briques', comp: 'renard', compName: '', sound: true, vibrate: true, examDate: EXAM_DATE_DEFAULT, items: {}, seeds: 3, forest: [], sessions: {}, exams: [], lastSeed: {}, acc: ['bois'], wear: { hat: '', aura: '', glasses: '', bat: 'bois' }, look: {}, badges: [], newBadges: [], anim: 'auto', seenFiche: {} });
+const buildAny = (key, focus) => /^n[g23]-/.test(key) ? buildQuestNG(key, focus) : /^a[s23]-/.test(key) ? buildQuestAS(key, focus) : key.startsWith('e3-') ? buildQuestEU3(key, focus) : key.startsWith('e2-') ? buildQuestEU2(key, focus) : key.startsWith('eu-') ? buildQuestEU(key, focus) : buildQuest(key, focus);
+const DEFAULT_STATE = () => ({ v: 1, chapter: 'energie', examDates: {}, seenChapters: ['europe', 'energie'], onboarded: false, name: '', theme: 'briques', comp: 'renard', compName: '', sound: true, vibrate: true, examDate: EXAM_DATE_DEFAULT, items: {}, seeds: 3, forest: [], sessions: {}, exams: [], lastSeed: {}, acc: ['bois'], wear: { hat: '', aura: '', glasses: '', bat: 'bois' }, look: {}, badges: [], newBadges: [], anim: 'auto', seenFiche: {} });
 let S = load(); normalize();
 function normalize() { S.examDates = S.examDates || {}; if (!S.chapter) S.chapter = 'europe'; if (!S.seenChapters) S.seenChapters = S.onboarded ? ['foret'] : ['europe']; S.wear = Object.assign({ hat: '', aura: '', glasses: '', bat: 'bois' }, S.wear || {}); S.acc = S.acc || []; if (!S.acc.includes('bois')) S.acc.push('bois'); S.look = S.look || {}; S.seenFiche = S.seenFiche || {}; if (!S.anim) S.anim = 'auto';
   S.items = S.items || {}; S.lastSeed = S.lastSeed || {};
@@ -4511,6 +5142,10 @@ function bannerArt(k) { // petite illustration de la matière (dessin fixe, aucu
     <circle cx="108" cy="62" r="8" fill="#3f8fd6"/><path d="M103 60q4 -5 9 0q2 5 -4 6q-5 0 -5 -6Z" fill="#3fa34d"/><circle cx="121" cy="54" r="2.6" fill="#c9cfe0"/>
     <ellipse cx="166" cy="36" rx="26" ry="6" fill="none" stroke="#f1e2a8" stroke-width="3" transform="rotate(-18 166 36)"/><circle cx="166" cy="36" r="14" fill="#e3c77a"/>
     <path d="M150 104L196 86" stroke="#9fe8ff" stroke-width="4" stroke-linecap="round" opacity=".7"/><circle cx="150" cy="104" r="4" fill="#fff"/></svg>`;
+  if (k.indexOf('energie') === 0) return `<svg class="bn-svg" viewBox="0 0 220 120" aria-hidden="true"><circle cx="186" cy="24" r="14" fill="#f2c335"/><path d="M0 104H220V120H0Z" fill="#3cc46a"/>
+    <path d="M0 52H58V104H0Z" fill="#2f8cff"/><path d="M0 52q7 -5 14.500 0t14.500 0t14.500 0t14.500 0V58H0Z" fill="#a9dcff"/><path d="M58 42H72L98 104H58Z" fill="#c9ccd2" stroke="#1d2330" stroke-width="2"/>
+    <path d="M96 78L128 44Q148 58 168 44L206 74" stroke="#fff" stroke-width="1.8" fill="none"/><g stroke="#eef7ff" stroke-width="2.600" fill="none"><path d="M120 104L128 38L136 104M117 50H139M124 80H132"/><path d="M160 104L168 38L176 104M157 50H179M164 80H172"/></g>
+    <path d="M194 104V80L206 70L218 80V104Z" fill="#fffaf0" stroke="#1d2330" stroke-width="2"/><rect x="202" y="90" width="8" height="14" fill="#f2c335"/><path d="M34 12L18 36H30L24 54L46 28H33Z" fill="#f2c335" stroke="#8a5a00" stroke-width="1.500"/></svg>`;
   if (k === 'foret') return `<div class="bn-art">${icon('tree', 54)}${icon('leaf', 40)}${icon('tree', 46)}</div>`;
   return `<svg class="bn-svg" viewBox="0 0 220 120" aria-hidden="true"><path d="M8 86 C48 20 120 96 208 30" fill="none" stroke="#7a5c33" stroke-width="2.2" stroke-dasharray="2 7" stroke-linecap="round"/>
     <g transform="translate(176 84)" opacity=".9"><circle r="22" fill="rgba(251,244,226,.6)" stroke="#7a5c33" stroke-width="1.4"/><path d="M-27 0L0 -3.4L27 0L0 3.4Z" fill="#b08d57"/><path d="M0 -29L3.6 0L0 29L-3.6 0Z" fill="#7a5c33"/><path d="M0 -29L3.6 0L0 0Z" fill="#c0392b"/></g>
@@ -4522,7 +5157,7 @@ function screenHome() {
   const C = CH(), R = RW(), d = daysLeft(), pct = masteryPct(), due = dueCount(), nM = C.items.filter(i => mastered(i.id)).length;
   const nextLv = C.level ? levelsOf(C).find(c => c.level === C.level + 1) : null;
   // une matière ajoutée depuis la dernière visite : on l'annonce une fois (sauf pendant qu'on est déjà dedans)
-  const newSub = Object.values(CHAPTERS).find(c => !c.base && c.announce !== false && c.key === 'astro' && !S.seenChapters.includes(c.key) && baseKey() !== c.key) || null;
+  const newSub = Object.values(CHAPTERS).find(c => !c.base && c.announce !== false && ['energie', 'astro'].includes(c.key) && dayNum((S.examDates && S.examDates[c.key]) || c.date) >= today() && !S.seenChapters.includes(c.key) && baseKey() !== c.key) || null;
   if (!S.seenChapters.includes(baseKey())) { S.seenChapters.push(baseKey()); save(); }
   const has3d = !!(C.model3d && MODEL3D.ok);
   const days = []; const t = today(), ex = dayNum(exDate());
@@ -4542,7 +5177,7 @@ function screenHome() {
       <button class="btn alt sm" id="b-chap">Changer de matière</button>${levelSwitch(C)}</div>
     ${(C.base || C.key) === 'europe' && !S.seenNew2 ? `<div class="panel newbox"><div class="row"><span class="pship">${shipSVG(RACE_COL[1], 64)}</span><div class="grow"><h3>Nouveau</h3><p style="margin-top:4px"><b>Trois niveaux</b>, de plus en plus difficiles. À chaque niveau, une récompense différente : une <b>toile à peindre</b>, un <b>carnet de dessin</b>, puis un <b>garage</b> pour composer ta musique.</p><p style="margin-top:6px">Les questions changent de forme d’une fois à l’autre, et l’appli explique chaque réponse dans d’autres mots. Il y a aussi la <b>course en famille</b>.</p></div></div><div class="row" style="margin-top:12px"><button class="btn" id="n2">Essayer le niveau 2</button><button class="btn alt" id="nr">Voir la course</button><span class="grow"></span><button class="btn ghost sm" id="nx">Plus tard</button></div></div>` : ''}
     ${nextLv && S.seenNew2 && pct >= 80 ? `<div class="fact row"><span class="grow">Niveau ${C.level} maîtrisé à ${pct} %. Passe au <b>niveau ${nextLv.level} · ${nextLv.levelName}</b> : c’est plus difficile, et une nouvelle récompense t’attend.</span><button class="btn sm" id="n2b">Niveau ${nextLv.level}</button></div>` : ''}
-    ${newSub ? `<div class="panel newbox nsub"><div class="row"><span class="pship">${icon(newSub.icon, 56)}</span><div class="grow"><h3>Nouvelle matière : ${newSub.subject}</h3><p style="margin-top:4px"><b>${newSub.title}</b>. Examen : ${longDate((S.examDates[newSub.key]) || newSub.date)}. Trois niveaux, des fiches de révision et les mots exacts de tes notes de cours.</p></div></div><div class="row" style="margin-top:12px"><button class="btn" id="ns-go">Voir la ${newSub.subject.toLowerCase()}</button><span class="grow"></span><button class="btn ghost sm" id="ns-no">Plus tard</button></div></div>` : ''}
+    ${newSub ? `<div class="panel newbox nsub"><div class="row"><span class="pship">${icon(newSub.icon, 56)}</span><div class="grow"><h3>Nouvelle matière : ${newSub.subject}</h3><p style="margin-top:4px"><b>${newSub.title}</b>. Examen : ${longDate((S.examDates[newSub.key]) || newSub.date)}. ${newSub.announceTxt || 'Trois niveaux, des fiches de révision et les mots exacts de tes notes de cours.'}</p></div></div><div class="row" style="margin-top:12px"><button class="btn" id="ns-go">Voir la ${newSub.subject.toLowerCase()}</button><span class="grow"></span><button class="btn ghost sm" id="ns-no">Plus tard</button></div></div>` : ''}
     <div class="panel hero">${compSVG(76)}<div class="grow"><h2>Salut ${esc(S.name)} !</h2><p class="muted">${msg}</p></div>
       <div class="ring" style="--p:${pct}"><span>${pct}%</span></div></div>
     <button class="btn big cta" id="b-session">${icon('star', 40)}<span>Séance du jour<small>${due ? `Un mélange de tous les sujets · environ 10 minutes · ${due} élément${due > 1 ? 's' : ''} à voir` : 'Tout est à jour pour aujourd’hui'}</small></span></button>
@@ -4647,7 +5282,7 @@ function applyUpdate(force) {
    MOTEUR DE PARTIE (quête, séance, examen)
    ========================================================= */
 const SESSION_MAX = 10;
-const MAP_TYPES = ['route', 'zone', 'peoples', 'mapTap', 'mapName', 'cityTap', 'trace'];
+const MAP_TYPES = ['route', 'zone', 'peoples', 'mapTap', 'mapName', 'cityTap', 'trace', 'epingles'];
 function ficheKey(k) { const q = ALL_QUESTS.find(x => x.key === k); return (q && q.fiche) || k; }
 const hasFiche = k => typeof FICHES !== 'undefined' && !!FICHES[ficheKey(k)];
 const neverPlayed = k => !ALL_ITEMS.some(i => i.quest === k && st(i.id).n > 0);
@@ -4691,7 +5326,7 @@ function renderStep(run) {
   setBiome(q ? q.biome : 'default');
   const pct = Math.round(100 * run.i / run.steps.length);
   const canPeek = run.opt.mode !== 'exam' && q && hasFiche(q.key);
-  const typing = (step.type === 'route' && ['type', 'table', 'sheet'].includes(step.mode)) || step.type === 'essay'; // réponse au clavier : on garde la place pour la carte
+  const typing = (step.type === 'route' && ['type', 'table', 'sheet'].includes(step.mode)) || step.type === 'essay' || step.type === 'tablo' || (step.type === 'epingles' && step.mode === 'ecrire'); // réponse au clavier : on garde la place pour la carte
   const n = mount(`<div class="screen fadein ${MAP_TYPES.includes(step.type) ? 'mapstep' : ''} ${typing ? 'typing' : ''}">
     <div class="topbar"><button class="btn alt" id="quit">Quitter</button><div class="progress"><div style="width:${pct}%"></div></div>${canPeek ? '<button class="btn alt" id="peek">Fiche</button>' : ''}<span class="chip" id="seedchip">${icon(RW().icon, 18)} <b>${wal()}</b></span></div>
     <div id="scenebox"></div>
