@@ -4182,7 +4182,7 @@ GAMES.epingles = (stage, s, api) => {
   const next = () => {
     if (!wrap.isConnected) return;
     if (mute && cur) { $('.labels', ctl.fx).innerHTML = ''; path(cur).classList.remove('good', 'glow'); path(cur).classList.add('found'); ctl.tween([0, 0, 1000], 350); }
-    i++; tries = 0; close = false; cur = list[i]; if (document.body.classList.contains('mapfull')) tip.style.visibility = 'hidden';
+    i++; tries = 0; close = false; cur = list[i]; tip.style.visibility = 'hidden'; // l'explication du pays précédent s'efface, sa place reste (rien ne saute à l'écran)
     if (!cur) { const g = list.filter(p => by[p.k]).length, bad = list.filter(p => !by[p.k]); api.result(list.map(p => ({ id: s.pre + 'p-' + p.k, ok: by[p.k] })), { explain: `${g} sur ${N}.` + (bad.length ? ` À revoir sur la carte : ${bad.map(p => `<b>${p.l}</b> ${p.name} (${p.ou})`).join(' ; ')}.` : '') }); return; }
     lock = false;
     if (place) {
@@ -4793,7 +4793,7 @@ const pick = a => a[Math.floor(Math.random() * a.length)];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const REDUCED = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-const APP_VERSION = "2026-12-14T05:14";
+const APP_VERSION = "2026-12-15T05:42";
 let LITE = false; // mode léger : moins d'animations, pour que tout reste fluide sur un appareil lent
 
 /* ---------- État et sauvegarde (reste sur l'appareil) ---------- */
